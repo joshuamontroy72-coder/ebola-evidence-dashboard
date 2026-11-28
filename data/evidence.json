@@ -1,50 +1,50 @@
 {
- "generated_at": "2026-11-27T20:04:24+00:00",
- "record_count": 1492,
- "new_last_run": 9,
+ "generated_at": "2026-11-28T19:02:31+00:00",
+ "record_count": 1503,
+ "new_last_run": 11,
  "counts": {
   "by_type": {
-   "News story": 685,
-   "Journal article": 630,
+   "News story": 696,
+   "Journal article": 631,
    "Clinical trial": 97,
-   "Guideline / NITAG": 57,
+   "Guideline / NITAG": 56,
    "Preprint": 19,
    "Press release": 3,
    "Outbreak report": 1
   },
   "by_channel": {
-   "News (CBC / STAT / Reuters / …)": 685,
-   "Journals (Europe PMC / PubMed)": 630,
+   "News (CBC / STAT / Reuters / …)": 696,
+   "Journals (Europe PMC / PubMed)": 631,
    "ClinicalTrials.gov": 97,
    "WHO IRIS guidance": 35,
-   "Other guidance (Africa CDC / gov)": 22,
+   "Other guidance (Africa CDC / gov)": 21,
    "Preprints (bioRxiv / medRxiv)": 19,
    "Press releases": 3,
    "WHO Disease Outbreak News": 1
   },
   "by_intervention": {
-   "Vaccine": 714,
-   "Unspecified": 571,
-   "Other therapeutic": 210,
+   "Vaccine": 723,
+   "Unspecified": 572,
+   "Other therapeutic": 211,
    "Monoclonal antibody": 68
   },
   "by_species": {
-   "human": 879,
-   "na": 553,
+   "human": 882,
+   "na": 561,
    "animal": 60
   },
-  "bundibugyo": 652,
-  "canadian": 89,
-  "new": 149,
+  "bundibugyo": 653,
+  "canadian": 90,
+  "new": 155,
   "with_altmetric": 0
  },
  "source_status": {
-  "Europe PMC (journals + preprints)": 1016,
+  "Europe PMC (journals + preprints)": 1014,
   "ClinicalTrials.gov": 111,
   "WHO IRIS (guidance/technical reports)": 73,
-  "WHO Disease Outbreak News (targeted search)": 24,
-  "Direct feeds (CIDRAP/WHO/EID/Africa CDC/bioRxiv/medRxiv)": 105,
-  "Google News (CBC/STAT/Reuters/...)": 231
+  "WHO Disease Outbreak News (targeted search)": 37,
+  "Direct feeds (CIDRAP/WHO/EID/Africa CDC/bioRxiv/medRxiv)": 101,
+  "Google News (CBC/STAT/Reuters/...)": 319
  },
  "coverage": {
   "channels": [
@@ -58,18 +58,216 @@
    "Press releases"
   ],
   "run_counts": {
-   "Journals (Europe PMC / PubMed)": 442,
+   "Journals (Europe PMC / PubMed)": 441,
    "Preprints (bioRxiv / medRxiv)": 0,
    "ClinicalTrials.gov": 96,
    "WHO IRIS guidance": 19,
    "WHO Disease Outbreak News": 0,
    "Other guidance (Africa CDC / gov)": 2,
-   "News (CBC / STAT / Reuters / …)": 137,
+   "News (CBC / STAT / Reuters / …)": 151,
    "Press releases": 0
   },
   "fetcher_errors": []
  },
  "records": [
+  {
+   "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+   "summary": "Uganda starts mRNA Ebola vaccine trial in first for Africa Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wwRDlWSGVDUVNERWhibXE0dTg0M2tCelI1UUNsSk9KRklWbTMzNDF6cUM2OVFtbVZJbGFfOEVoaVIwYUFnenpOdHc1T1Zhdkk0UHh5NGxSbnZVZW5RMVBkWTU0TXRiVDRnUnJGOFFRdlRxem1sQ0liMEpjbnREdkFkS1VjNFRQU1FBTEdDSHlMMTlFS1NrY0pDTGVHMlhhSWfSAacBQVVfeXFMUC1Mc0k3Rks5ck02WU9heFZDSmVzZ1c5X2tOOTJQUjZ1eTViVVdzbDA2VDgxM253akV5dmVaRUMySG14djhDOXFPRGhNSl9COXAzNUE5U3hFMFhGVThweU9wbUpraWc4RjBpcXhHNWpfQzBzRU9SSXgteUpOZlp2VWJwdWlXT0dpaW55WVZNSVFJbTMyWE5rOHBqb3RvOGNyREFSSnN2WG8?oc=5",
+   "doi": "",
+   "source": "Al Jazeera",
+   "source_type": "news",
+   "published_date": "2026-11-28",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola vaccine"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "796936fc5e07eeb1",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Uganda Starts mRNA Ebola Vaccine Trial Amid Rising Deaths In Congo",
+   "summary": "Uganda Starts mRNA Ebola Vaccine Trial Amid Rising Deaths In Congo NDTV",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmZpbVJwZzVncTRmMmZDUGJDSnRzLURVQjROVWI4d1lhbWdvcUlrLXBFLWhybTlRN09fS2ZIV1BzNzQ5NmFodWoydWFTZVBOYlRoZlp1MGhFWHV3RzRuQXFxRFpxSG02T3RRRUsyTUNDc0hYdGFUa0stZnZxZVRQZTVkeC13dWItSV8wbGh3Q2Y0WnpPMnBWMDZBUVlHc0ExVERmMTN3?oc=5",
+   "doi": "",
+   "source": "NDTV",
+   "source_type": "news",
+   "published_date": "2026-11-28",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "ERVEBO Ebola vaccine"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "6ca034bf616ab445",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Uganda Ebola vaccine trial opens testing to children as young as one",
+   "summary": "Uganda Ebola vaccine trial opens testing to children as young as one finchannel",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0c4MmQ1NTZfVFZ2Zm85UjVXUUQ5bkJ3ZUlUbkRTdWYzc2tsQ1BDNHI4dDlNRUp0eWJteGozdkVfRkF4ZnVqQnJvTDhMLUJHVzZWeGgwQ1NBb1pNb1dnMnRIaWU1MWs1R0ZIWUZwYlFMdDhOUWhULTJkLWVEdUFkR0lpNVpESWtUSzNDZkh2MDJ2RXlvNUNINVByU1h4NVZnR1J5SE9VdmkwZXhnazB2WnpuZEVDQQ?oc=5",
+   "doi": "",
+   "source": "finchannel",
+   "source_type": "news",
+   "published_date": "2026-11-28",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "WHO Ebola vaccine recommendation OR prioritization"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "ca51767bd6b4b045",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+   "summary": "Uganda begins Africa's first mRNA Ebola vaccine trial Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclRITVZsOGZqQ2RicnlWUDVlX2V1SmZwNm1UTExWRFBsRUFFVlFTeExqejN6TGYweG9HYms2NXFSNnhfRVUzNEVRUnRaRzR0V2REZzBYY05DR21sUGQtREFtM09YVTRSNFRZMUJ5NHljQjRVSUJSUFItUDRfR1BFUldXZ2xOZVJ5OWlzclFJZzF0QQ?oc=5",
+   "doi": "",
+   "source": "Euronews.com",
+   "source_type": "news",
+   "published_date": "2026-11-27",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola vaccine"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "55ec342302190961",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+   "summary": "Uganda begins Africa's first mRNA Ebola vaccine trial Yahoo News Canada",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlWG5OSEhBVDhueFFrcHlkdWpqVkdzSDlMODdxeGFjUnlTcGtuaW9neFFnT210eXNWaTR1LWxsU3lEWHBoVmNFN2RfZTEtbUpnaHFIaGYyS002YzdSWmpyRUlfU0JUb292V0FHYnB6QlNuTWpKeUluajhWazY1UQ?oc=5",
+   "doi": "",
+   "source": "Yahoo News Canada",
+   "source_type": "news",
+   "published_date": "2026-11-27",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola vaccine Canada"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": true,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "ad3d9e67b3985732",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Congo Ebola Outbreak: Rebels Fight 15 Miles From Bunia, Home to Vaccine and Drug Trials",
+   "summary": "Congo Ebola Outbreak: Rebels Fight 15 Miles From Bunia, Home to Vaccine and Drug Trials Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNWhacFlXemlFbFZJLWVRdEFFMU5kVG5OSWItTnRQa3VTOUxHMDlCeGE5UEFpVWI2YUdxWWJQczRYRElQVHFNOG9mV2gxdUJXdklWcHlFaTBWcjJUVzk2Z0JIcGhBbmRLSXd2SnZIZFdMTDVvNlV4aWlJRktEckJkOTk2SGZ0aml3NzVMOUxOOVhGcUVFa0tSb1hpb01FSlR6RGRJNG9QelZUWGpMbEpXNk84NUFIQ1B2dXFVYTVfbnY1bDgyQW4w?oc=5",
+   "doi": "",
+   "source": "Tech Times",
+   "source_type": "news",
+   "published_date": "2026-11-27",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Africa CDC Ebola vaccine guidance"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "f7bea4d1e1dcd568",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
   {
    "title": "Uganda launches Africa’s first trial of an mRNA Bundibugyo Ebola vaccine",
    "summary": "Uganda launches Africa’s first trial of an mRNA Bundibugyo Ebola vaccine CTV News",
@@ -82,7 +280,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -213,7 +411,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "WHO Ebola vaccine recommendation OR prioritization"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -273,14 +471,14 @@
    "summary": "Bundibugyo Ebola virus | Continental preparedness and response plan: November 2026 - May 2027 ReliefWeb",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVWxoT1dfdHdpcVpvejVnLVJRdUZHaDJtTVc4ai1xVDkwMlhCbjFnTHRKTzc0Vm5KeTRWQWZIZ1FYQ0VLUDBBY3lRSjd2TldjU3E0c1ZONENQclFtbXVWel9fT3JxSjVTZDRIcmNtV1o2TmI1Uk9IMjlkQ194REh3bi1iS0ZKU3VaRU4yd0x2YjJuOHBjTjFNcWVFWTZQNXRLY2tqUzYzckdjdjJCcHcxSFVHOE55TjRsY1ZNTDJ4OVVUVzg4Tk5UcUxpbXpKTnEzdVNHSXA2WFBZN00?oc=5",
    "doi": "",
-   "source": "ReliefWeb",
+   "source": "News",
    "source_type": "news",
    "published_date": "2026-11-25",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "feed": "WHO DON targeted search"
    },
    "intervention": [
     "unspecified"
@@ -311,7 +509,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "Ebola monoclonal antibody"
    },
    "intervention": [
     "unspecified"
@@ -331,6 +529,72 @@
    "is_new": true
   },
   {
+   "title": "Global vaccine group aims to buy 1.5 million doses of new Ebola Bundibugyo shot for Congo",
+   "summary": "Global vaccine group aims to buy 1.5 million doses of new Ebola Bundibugyo shot for Congo Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTi1aWEc4NWZDc1BNNzZNM3ZQbXh1ZlJYVXRsUEpRby1YWDJNZFBib0RMRjM4WWVnT3RFNUxqX2NZWDBjcHYzdHFaQ3ZOajd0MFlPMkdPQWtWbjRjQ0lMVzlUNmxvMk94dTQzbzhqN0FvTkJpcXZiOXZ1UlFCdUhKU2x3RTFtRnlpSlZaTi12Um5oS0t4V2V4eEFUNWFubmVHTWQ5RXpITDgtRUI2U0JfNWlNck8yOXZSVjNNam5PUHMwRC1ZVER0aFM2Zm95WllUdElxaVIwcnA3Q2RMbEtBRDhQYzU?oc=5",
+   "doi": "",
+   "source": "Reuters",
+   "source_type": "news",
+   "published_date": "2026-11-24",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola vaccine"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "na",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "1730bc2525a364e0",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Quick takes: Advance access to Ebola vaccine, chlorhexidine cloth shortage, more screwworm in Texas",
+   "summary": "Quick takes: Advance access to Ebola vaccine, chlorhexidine cloth shortage, more screwworm in Texas CIDRAP",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTdfTXFkeDVPc0ZUYm5hTjFndjFhYkFLOFRRTzdudFhSdlZ6LThVNXpoM2hCVThwdDdkeUdXLTNpZWx6eXZCWk5tWko1RnhGOWNjSm5USWpkeHpEWEplLXRjNE8wd0xPdHE1dWtWZWlua3Y1VHoyZjRtMnBvX2Z4NmFuaXVtTnk4ek5NOUtsZElwVm1qTFVpQlJaZFZ6NHd4dTlOWVdlOHVBaVUzV3B5UnRxR1hWN3UtbFhkdUlfRHM?oc=5",
+   "doi": "",
+   "source": "CIDRAP",
+   "source_type": "news",
+   "published_date": "2026-11-24",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola vaccine"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "ef583f32bc40561b",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
    "title": "Gavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo vaccines",
    "summary": "Gavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo vaccines Gavi, the Vaccine Alliance",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjJsZklQTkgwa3E3eEtYclZXTGtDTGFOVGk2eGl3bjdwQkJrUnRDc2hBejlscXJUUnBXNFFBdDlJa0lxdC1nT2ZLT1V1REZkUGdmYlRQb2pXTENXVmZyckI4ZHVlV0hFSjN2ZzJjeGsza2NrdW1YLVM4NHhaVFBHbGhsd21pNjVjQnBBNHNPSW1YQ0d2SkQzZVZtLXREN1puRlUxd2ZOUktsYkdPX3lLZ21SbmNjcTd0TU9r?oc=5",
@@ -342,7 +606,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -593,37 +857,6 @@
    "is_new": true
   },
   {
-   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
-   "summary": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria World Health Organization (WHO)",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93b2lkNHY5bzZ2N2pmeDVqQ0JXNGpkcURBUXdOR0toZ3NuRDZzX1hLdzhmRnVLMzdVbXhZSm5DOURpc2VwUW82WElsWWNUVl9DZEltTlE0RTVMbUVoOHdTX29uclZ1WVUzRTBObEVKZnBhdm1NOXc1YmNR?oc=5",
-   "doi": "",
-   "source": "News",
-   "source_type": "news",
-   "published_date": "2026-11-21",
-   "journal": "",
-   "authors": "",
-   "affiliations": "",
-   "extra": {
-    "feed": "WHO DON targeted search"
-   },
-   "intervention": [
-    "unspecified"
-   ],
-   "species": "na",
-   "bundibugyo": true,
-   "canadian": false,
-   "keywords_matched": [],
-   "id": "61de1debaffbdd72",
-   "first_seen": "2026-11-21",
-   "reviewed": false,
-   "intervention_labels": [
-    "Unspecified"
-   ],
-   "source_type_label": "News story",
-   "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
-  },
-  {
    "title": "Scientists intensify research into Bundibugyo Ebola strain amid Congo outbreak",
    "summary": "Scientists intensify research into Bundibugyo Ebola strain amid Congo outbreak سانا",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uUHVTNU9UTG9zcjM1OC1Da0RhaXJaN0NFZjVoVmhtNnZORG42NE9pTF92dnRSNDFtT1hjajlhTmtZaUtHWndTZDd3?oc=5",
@@ -708,6 +941,37 @@
    "keywords_matched": [],
    "id": "a1fbacc8813a25ea",
    "first_seen": "2026-11-23",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
+   "summary": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria World Health Organization (WHO)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93b2lkNHY5bzZ2N2pmeDVqQ0JXNGpkcURBUXdOR0toZ3NuRDZzX1hLdzhmRnVLMzdVbXhZSm5DOURpc2VwUW82WElsWWNUVl9DZEltTlE0RTVMbUVoOHdTX29uclZ1WVUzRTBObEVKZnBhdm1NOXc1YmNR?oc=5",
+   "doi": "",
+   "source": "News",
+   "source_type": "news",
+   "published_date": "2026-11-20",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "feed": "WHO DON targeted search"
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "na",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "61de1debaffbdd72",
+   "first_seen": "2026-11-21",
    "reviewed": false,
    "intervention_labels": [
     "Unspecified"
@@ -2255,7 +2519,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -2624,6 +2888,40 @@
    "is_new": true
   },
   {
+   "title": "Contemporary disease outbreaks across colonial borders: Rethinking Ebola response in the DRC-Uganda borderlands",
+   "summary": "",
+   "url": "https://europepmc.org/article/PMC/PMC13814011",
+   "doi": "",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-11-07",
+   "journal": "Dialogues in health",
+   "authors": "Kaawa-Mafigiri D, Schmidt-Sane M, Iradukunda C, Sewankambo N.",
+   "affiliations": "School of Social Sciences, Makerere University, Uganda | Department of Anthropology, Case Western Reserve University, USA | Center for Social Science Research on AIDS, Makerere University, Uganda | College of Health Sciences, Makerere University, Uganda",
+   "extra": {
+    "pmid": "",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "c7c85c7d8dacfdb3",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
+  {
    "title": "Weekly External Situation Report 26, Data as of 7 November 2026 - BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Kenya | Nigeria",
    "summary": "",
    "url": "https://iris.who.int/handle/10665/388073",
@@ -2849,6 +3147,39 @@
    "is_new": true
   },
   {
+   "title": "WHO recommends two new Ebola vaccine candidates for clinical trial in DR Congo",
+   "summary": "WHO recommends two new Ebola vaccine candidates for clinical trial in DR Congo Qazinform",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1VtYnk3VmxOcTF0MDlzZEZmdHRKYWFTRHR1bWdIX3EzeU1tQ2lueTNpcHpTTzVnclBJdFE2TjloYlEtZTM0V1hqZVdHM2tMM1ZsZU05dE96cHB2OWdPQTNqQnpWNzdSSzRLbXJBOWU3eHdOTkVOd1VwNlkzeEx0NDZMb1ZWUmVUZDNWUkZUc20tdkpEWml1Z3dFWm1pbF9YVFZfM2szdUZ4enJZMVk2UVVB0gGyAUFVX3lxTE1LSm5fb3lNQjlvN3ppWkNyem9Uc0dLOUtSZkwwR2lkbVB1dWtDNS01akxnd1AtNGhuWFFncjV4OFQ0d1JLbVM3TzlsMURTa0xCdERSdXNNSHRpMWF1YWtwNHFFcGlDdHcwZVJ6LW9DcjZZM3dWaDlUeVFEY3FLTVZPU0xkcnBpaEVSUzdEa2hFRC1ZOU1mNVVUZEpYM0hZZnIyR0lQNGxoR0RmSWt0Nk56ZkE?oc=5",
+   "doi": "",
+   "source": "Qazinform",
+   "source_type": "news",
+   "published_date": "2026-11-05",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola monoclonal antibody"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "ab8ceb5c2104cc30",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
    "title": "WHO adds two experimental vaccines to Ebola trial targeting deadly Bundibugyo strain",
    "summary": "WHO adds two experimental vaccines to Ebola trial targeting deadly Bundibugyo strain Capital FM Africa",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjNINHdrU19WSmkwbThjOUZpMUtVd0tJR0FhMUZaVTA0T0w0ZnBneWRfbUhDTXFIY3k0eU9FbzRQTFcwTE1xdzZBVFZaUGFxbDd6bmJ2ZFNjMlBwM3g3Z1Q3OVlWSjJ5dF9ZZzlSMUw1UGlJNzQySV9LWU1LTWlWeVBpT3VSVzNfSl9DQTQwLWZZbWNCeFNjcDJhYzNmOUxDNDVyMk9sU2V5UDZ5WHhV?oc=5",
@@ -2988,7 +3319,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "WHO Ebola vaccine recommendation OR prioritization"
+    "search_term": "Ebola monoclonal antibody"
    },
    "intervention": [
     "vaccine"
@@ -3091,7 +3422,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "unspecified"
@@ -3108,7 +3439,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "UK doctor with Ebola returns from Congo to London for treatment",
@@ -3141,7 +3472,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "British doctor who tested positive for Ebola in DRC returns to UK for treatment",
@@ -3174,7 +3505,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Alain Alithum: restoring trust in communities affected by Bundibugyo virus disease",
@@ -3560,7 +3891,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "other_therapeutic"
@@ -3820,7 +4151,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "ERVEBO Ebola vaccine"
    },
    "intervention": [
     "unspecified"
@@ -6162,7 +6493,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "SAGE OR NITAG OR TAG-CVP Ebola vaccine"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "vaccine"
@@ -6519,7 +6850,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Ebola Virus Disease in Pregnancy: Maternal-Fetal Outcomes, Vertical Transmission, and Implications for Vaccination-A Narrative Review",
@@ -8203,7 +8534,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "SAGE OR NITAG OR TAG-CVP Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -8752,7 +9083,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -8820,7 +9151,7 @@
    "affiliations": "Kampala.",
    "extra": {
     "pmid": "42849932",
-    "cited_by": 0,
+    "cited_by": 1,
     "open_access": false,
     "preprint_server": ""
    },
@@ -9440,6 +9771,39 @@
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
    "is_new": false
+  },
+  {
+   "title": "Can Obeldesivir Prevent Ebola Symptoms After Exposure? Drug Trial Moves Forward As Death Toll Crosses 4,000",
+   "summary": "Can Obeldesivir Prevent Ebola Symptoms After Exposure? Drug Trial Moves Forward As Death Toll Crosses 4,000 Health and Me",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcl9jTjRYNnJYX0FIdVljMks0ZjJvZGxjUFVaV2owdGUwWmFuZDJIRllMaEM3MEUyOW1ER2lpcUlScThiX2VYbU8wWUU5OXU0NzZOV1dDd0pNVHAtR2xyWDJfX2llS3dERm1NSkx0c3JOaG9ud05XbU9WOFk3c2JrLU5LM3FxNU8wbGtzSUtZdlFWVTdDUy05M2p4MzNfREdMdURlTnBxc0QtTUxFbmR6cUF5X1prSlZZeXFMOHZiZjVqS2FLZkxXWkZ3cmFvd1A4NjREVjRkb1J1X2RPaldsNjJQVHVvbDlCQWc?oc=5",
+   "doi": "",
+   "source": "Health and Me",
+   "source_type": "news",
+   "published_date": "2026-10-05",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola monoclonal antibody"
+   },
+   "intervention": [
+    "other_therapeutic"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "drug"
+   ],
+   "id": "bd5a7093e7bcd7d2",
+   "first_seen": "2026-11-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Other therapeutic"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
   },
   {
    "title": "Model-guided placement of decentralized diagnostics for spatial control of the 2026 Bundibugyo Ebola epidemic",
@@ -10492,7 +10856,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola monoclonal antibody"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "monoclonal"
@@ -11479,7 +11843,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -11584,7 +11948,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -13103,7 +13467,7 @@
    "affiliations": "",
    "extra": {
     "pmid": "42721070",
-    "cited_by": 0,
+    "cited_by": 1,
     "open_access": false,
     "preprint_server": ""
    },
@@ -13129,14 +13493,14 @@
    "summary": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZSFlLTWgwY19KbzgzYjhGOHRaOEZIMHFQbVFIRXNWTVpWaVdVeXF1S1VQTVJSZUVZMTB3V2dEbFlLcEVwQVBKWXd6NFg1QkN2Qk9kZG1HREN3eF9yNkJNTWVQN1B4dUIzbHQ5Ym03TWRHQW9wQXF3aU9R?oc=5",
    "doi": "",
-   "source": "World Health Organization (WHO)",
+   "source": "News",
    "source_type": "news",
    "published_date": "2026-09-10",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola outbreak Congo vaccine"
+    "feed": "WHO DON targeted search"
    },
    "intervention": [
     "unspecified"
@@ -13703,7 +14067,7 @@
    "affiliations": "Pandemic Sciences Institute University of Oxford, Oxford, OX3 7BN, UK; Centre for Human Genetics, University of Oxford, Oxford, UK. Electronic address: grace.hood@well.ox.ac.uk. | Centre de Recherche et d'Analyse Biomédicale (CRAM), Kangbalamè, Macenta, Republic of Guinea. | Pandemic Sciences Institute University of Oxford, Oxford, OX3 7BN, UK; Centre for Human Genetics, University of Oxford, Oxford, UK. | Department of Biochemistry, University of Oxford, Oxford, UK; Kavli Institute for NanoScience Discovery, University of Oxford, Oxford, UK. | Pandemic Sciences Institute University of Oxford, Oxford, OX3 7BN, UK; Centre for Human Genetics, University of Oxford, Oxford, UK. Electronic address: miles.carroll@ndm.ox.ac.uk.",
    "extra": {
     "pmid": "42697215",
-    "cited_by": 0,
+    "cited_by": 1,
     "open_access": false,
     "preprint_server": ""
    },
@@ -14373,7 +14737,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -15816,7 +16180,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -15849,7 +16213,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola vaccine"
+    "search_term": "ERVEBO Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -15939,14 +16303,14 @@
    "summary": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lSWlXU0ZGVGtvTm9COTJHUnhNNEhYVWVSNFNCZHRpWERuamRoTThNcnJ4WkRhQzUwbFh2NHBYM2VxLUZLeVh1bnRjQzhtZHRxaF9pWnJ0MkZHUDVfbTV0THQ2TldQOWE4T0hzUjJKTWJkTk83UHJlWGpR?oc=5",
    "doi": "",
-   "source": "World Health Organization (WHO)",
+   "source": "News",
    "source_type": "news",
    "published_date": "2026-08-28",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola outbreak Congo vaccine"
+    "feed": "WHO DON targeted search"
    },
    "intervention": [
     "unspecified"
@@ -16974,7 +17338,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola monoclonal antibody"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "monoclonal",
@@ -19134,7 +19498,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola outbreak Congo vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -19401,7 +19765,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -19434,7 +19798,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -19460,14 +19824,14 @@
    "summary": "WHO Rapid Risk Assessment-Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo v4 World Health Organization (WHO)",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWm1ocm1HcTF6THNfYVl4OWVvN2ZzQkhkU292ZUN5WFAzVmhpRy1qVl9WM1hzU295SDAwVWdjZDZVdWhvcmQ3YkNwT2VZVzZvMFI4TDg1bVcwX2Z6LVNRUWFxQTdDR05BbTVfT1VlVzhLbTg4aV9mT3A1OTVMOTFZbk4tYjdvS2JCSnhGT0EySzZkakRrMDJiX01lbUxNWURscDYzRHBsejdIVnBRdUJTX2xDWnpIQVpHekNKY2RROU16WVBVRWw4b0tBRDh0ZzZPdS1Ibk9jS2p6MFU?oc=5",
    "doi": "",
-   "source": "World Health Organization (WHO)",
+   "source": "News",
    "source_type": "news",
    "published_date": "2026-08-20",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "feed": "WHO DON targeted search"
    },
    "intervention": [
     "unspecified"
@@ -19831,7 +20195,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "unspecified"
@@ -20215,18 +20579,18 @@
    "is_new": false
   },
   {
-   "title": "Three Months into the Bundibugyo Ebola Outbreak: Now is the time for Decisive Action - Home – Africa CDC",
+   "title": "Three Months into the Bundibugyo Ebola Outbreak: Now is the time for Decisive Action",
    "summary": "Three Months into the Bundibugyo Ebola Outbreak: Now is the time for Decisive Action Home – Africa CDC",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY3FSZUZ6VDViQVJkalN3WXAxOFRSRWtZbXZZSDlOMDg1TlFCUXJ0SFNGS0xaNTFCMWdWV1hxbXlFYjhKOE5LTm1UTzBsbFBtRW5zWlhKTzlNOFNsRUVZTnlhTkVHVFkteUdZNko5RS0tY2lrb2JXVkE1MExDaF9uMUhUeWdMa2c3S3oyQ1ZEcHpPZ1JQYTNJVFM4czFFSEt1cWFGZGJrY0Fva3NFcXlDRi1tNlBCZ3c?oc=5",
    "doi": "",
-   "source": "Africa CDC",
-   "source_type": "guideline",
+   "source": "Home – Africa CDC",
+   "source_type": "news",
    "published_date": "2026-08-17",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "feed": "Africa CDC"
+    "search_term": "Africa CDC Ebola vaccine guidance"
    },
    "intervention": [
     "unspecified"
@@ -20241,8 +20605,8 @@
    "intervention_labels": [
     "Unspecified"
    ],
-   "source_type_label": "Guideline / NITAG",
-   "channel": "Other guidance (Africa CDC / gov)",
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
    "is_new": false
   },
   {
@@ -21255,7 +21619,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola outbreak Congo vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -21355,7 +21719,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -21597,7 +21961,7 @@
    "affiliations": "Department of Research, Medical Research Circle (MedReC), Goma, DR, Congo. | Department of Research, Medical Research Circle (MedReC), Goma, DR, Congo. | Department of Mathematics, University of Manchester, Manchester, United Kingdom. | Department of Research, Medical Research Circle (MedReC), Goma, DR, Congo. | Department of Research, Medical Research Circle (MedReC), Goma, DR, Congo. | Department of Research, Medical Research Circle (MedReC), Goma, DR, Congo. | Department of Community Health, Faculty of Health Sciences, Mbarara University of Science and Technology, Mbarara, Uganda. | Office of the Vice Chancellor, Mbarara University of Science and Technology, Mbarara, Uganda.",
    "extra": {
     "pmid": "42633137",
-    "cited_by": 0,
+    "cited_by": 1,
     "open_access": true,
     "preprint_server": ""
    },
@@ -23153,7 +23517,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola outbreak Congo vaccine"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "vaccine"
@@ -24193,7 +24557,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola vaccine Canada"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -24418,7 +24782,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "WHO accelerates Ebola vaccine trials as DR Congo outbreak death toll reaches 1,700",
@@ -25324,7 +25688,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -25682,7 +26046,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -25847,14 +26211,14 @@
    "summary": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42cEY2SzNPVkpaMDI3Y3dmWVMzbTlNTEcxQUdZM0JrT3BGR3pTNTI4OC1GMUhQOGFXc1VTNTVCdnFTR1g4RmsxVml3SndFUUNtd19ybUV2ekFOSDJlSnAwZHRCZzlyVE5ZLW1JYnRQWUE1QVlHYTdUemZR?oc=5",
    "doi": "",
-   "source": "World Health Organization (WHO)",
+   "source": "News",
    "source_type": "news",
    "published_date": "2026-08-01",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "feed": "WHO DON targeted search"
    },
    "intervention": [
     "unspecified"
@@ -27801,7 +28165,7 @@
    "affiliations": "Department of Medicine, University of Texas Southwestern Medical Center, Dallas, TX 75390, USA; Peter O'Donnell Jr School of Public Health, University of Texas Southwestern Medical Center, Dallas, TX, USA. Electronic address: krutika.kuppalli@utsouthwestern.edu. | Mongbwalu General Referral Hospital, Mongbwalu, DR Congo. | Institute of Global Health, University of Geneva, Geneva, Switzerland; Geneva Centre for Emerging Viral Diseases, University Hospitals of Geneva, Geneva, Switzerland; Department of Epidemiology, Johns Hopkins University, Baltimore, MD, USA. | Médecins Sans Frontières, Brussels, Belgium. | Médecins Sans Frontières, Mongbwalu, DR Congo; Epicentre, Paris, France. | Médecins Sans Frontières, Geneva, Switzerland. | Médecins Sans Frontières, Geneva, Switzerland. | Department of Neurology, University Hospital of Kinshasa, Kinshasa, DR Congo; Institut National de Recherche Biomédicale, Kinshasa, DR Congo.",
    "extra": {
     "pmid": "42476156",
-    "cited_by": 3,
+    "cited_by": 5,
     "open_access": false,
     "preprint_server": ""
    },
@@ -34154,7 +34518,7 @@
    "affiliations": "World Health Organization, Regional Office for Africa, Brazzaville, Republic of the Congo. | World Health Organization, Regional Office for Africa, Nairobi, Kenya. Electronic address: chamlad@who.int. | World Health Organization, Regional Office for Africa, Brazzaville, Republic of the Congo.",
    "extra": {
     "pmid": "42248168",
-    "cited_by": 1,
+    "cited_by": 2,
     "open_access": false,
     "preprint_server": ""
    },
@@ -42339,7 +42703,7 @@
    "affiliations": "Department of Immunology, Uganda Virus Research Institute, Entebbe, Uganda. | Department of Immunology, Uganda Virus Research Institute, Entebbe, Uganda. | Uganda Virus Research Institute and London School of Hygiene & Tropical Medicine (MRC/UVRI & LSHTM) Uganda Research Unit, Entebbe, Uganda. | Department of Immunology, Uganda Virus Research Institute, Entebbe, Uganda. | Department of Immunology, Uganda Virus Research Institute, Entebbe, Uganda. | Uganda Virus Research Institute and London School of Hygiene & Tropical Medicine (MRC/UVRI & LSHTM) Uganda Research Unit, Entebbe, Uganda. | Uganda Virus Research Institute and London School of Hygiene & Tropical Medicine (MRC/UVRI & LSHTM) Uganda Research Unit, Entebbe, Uganda. | Department of Immunology, Uganda Virus Research Institute, Entebbe, Uganda.",
    "extra": {
     "pmid": "41918761",
-    "cited_by": 6,
+    "cited_by": 8,
     "open_access": true,
     "preprint_server": ""
    },
@@ -45001,7 +45365,7 @@
    "affiliations": "State Research Center of Virology and Biotechnology VECTOR, Rospotrebnadzor, Koltsovo 630559, Russia. | State Research Center of Virology and Biotechnology VECTOR, Rospotrebnadzor, Koltsovo 630559, Russia. | Department of Natural Sciences, Novosibirsk State University, Pirogova st., 2, Novosibirsk 630090, Russia. | Synchrotron Radiation Facility-Siberian Circular Photon Source \"SKlF\" Boreskov Institute of Catalysis of Siberian Branch of the Russian Academy of Sciences, Nikolskiy pr-t, 1, Koltsovo 630559, Russia.",
    "extra": {
     "pmid": "40136471",
-    "cited_by": 6,
+    "cited_by": 8,
     "open_access": true,
     "preprint_server": ""
    },
