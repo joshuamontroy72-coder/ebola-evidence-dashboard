@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T04:23:53+00:00",
- "record_count": 1607,
- "new_last_run": 6,
+ "generated_at": "2026-12-13T03:03:33+00:00",
+ "record_count": 1616,
+ "new_last_run": 9,
  "counts": {
   "by_type": {
-   "News story": 774,
-   "Journal article": 649,
+   "News story": 777,
+   "Journal article": 655,
    "Clinical trial": 98,
    "Guideline / NITAG": 61,
    "Preprint": 21,
@@ -13,8 +13,8 @@
    "Outbreak report": 1
   },
   "by_channel": {
-   "News (CBC / STAT / Reuters / …)": 774,
-   "Journals (Europe PMC / PubMed)": 649,
+   "News (CBC / STAT / Reuters / …)": 777,
+   "Journals (Europe PMC / PubMed)": 655,
    "ClinicalTrials.gov": 98,
    "WHO IRIS guidance": 39,
    "Other guidance (Africa CDC / gov)": 22,
@@ -23,28 +23,28 @@
    "WHO Disease Outbreak News": 1
   },
   "by_intervention": {
-   "Vaccine": 781,
-   "Unspecified": 608,
-   "Other therapeutic": 220,
+   "Vaccine": 784,
+   "Unspecified": 611,
+   "Other therapeutic": 223,
    "Monoclonal antibody": 69
   },
   "by_species": {
-   "human": 924,
-   "na": 622,
+   "human": 930,
+   "na": 625,
    "animal": 61
   },
-  "bundibugyo": 714,
+  "bundibugyo": 718,
   "canadian": 93,
-  "new": 176,
+  "new": 174,
   "with_altmetric": 0
  },
  "source_status": {
-  "Europe PMC (journals + preprints)": 443,
+  "Europe PMC (journals + preprints)": 1017,
   "ClinicalTrials.gov": 112,
   "WHO IRIS (guidance/technical reports)": 73,
-  "WHO Disease Outbreak News (targeted search)": 60,
-  "Direct feeds (CIDRAP/WHO/EID/Africa CDC/bioRxiv/medRxiv)": 122,
-  "Google News (CBC/STAT/Reuters/...)": 317
+  "WHO Disease Outbreak News (targeted search)": 39,
+  "Direct feeds (CIDRAP/WHO/EID/Africa CDC/bioRxiv/medRxiv)": 113,
+  "Google News (CBC/STAT/Reuters/...)": 268
  },
  "coverage": {
   "channels": [
@@ -58,18 +58,54 @@
    "Press releases"
   ],
   "run_counts": {
-   "Journals (Europe PMC / PubMed)": 209,
+   "Journals (Europe PMC / PubMed)": 446,
    "Preprints (bioRxiv / medRxiv)": 0,
    "ClinicalTrials.gov": 97,
    "WHO IRIS guidance": 17,
    "WHO Disease Outbreak News": 0,
-   "Other guidance (Africa CDC / gov)": 2,
-   "News (CBC / STAT / Reuters / …)": 154,
+   "Other guidance (Africa CDC / gov)": 0,
+   "News (CBC / STAT / Reuters / …)": 144,
    "Press releases": 0
   },
   "fetcher_errors": []
  },
  "records": [
+  {
+   "title": "A panel of biologically contained orthoebolaviruses for the screening of broad-spectrum antivirals",
+   "summary": "Filoviruses, particularly those of the Orthoebolavirus genus, pose ongoing public health threats due to their increasing frequency and geographic spread. However, research has been impeded by their classification as risk group 4 agents and the associated high-containment requirements. We and others have previously reported biologically contained systems for Ebola virus, Marburg virus, and Sudan virus. Here, we expand this repertoire to the remaining currently recognized human-relevant orthoebolaviruses: Taï Forest virus, Bundibugyo virus, and Reston virus. We optimized a high-throughput scr…",
+   "url": "https://doi.org/10.1371/journal.pntd.0014934",
+   "doi": "10.1371/journal.pntd.0014934",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-12-11",
+   "journal": "PLoS neglected tropical diseases",
+   "authors": "Verlinden J, Stroobants J, Sacramento Nonay J, Willems C, Govaerts K, Van Holm B, Chiu W, Schepers J, Francken T, Lemmens V, Vermeire K, Vanmechelen B, Maes P.",
+   "affiliations": "Department of Microbiology, KU Leuven, Rega Institute, Immunology and Transplantation, Clinical and Epidemiological Virology, Leuven, Belgium. | Department of Microbiology, KU Leuven, Rega Institute, Immunology and Transplantation, Molecular, Structural and Translational Virology, Leuven, Belgium. | Department of Immunology and Microbiology, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark. | Department of Microbiology, KU Leuven, Rega Institute, Immunology and Transplantation, Clinical and Epidemiological Virology, Leuven, Belgium. | Department of Microbiology, KU Leuven, Rega Institute, Immunology and Transplantation, Clinical and Epidemiological Virology, Leuven, Belgium. | Department of Microbiology, KU Leuven, Rega Institute, Immunology and Transplantation, Clinical and Epidemiological Virology, Leuven, Belgium. | Department of Microbiology, KU Leuven, Rega Institute, Immunology and Transplantation, Antiviral Drug and Vaccine Research Group, Leuven, Belgium. | Department of Microbiology, KU Leuven, Rega Institute, Immunology and Transplantation, Antiviral Drug and Vaccine Research Group, Leuven, Belgium.",
+   "extra": {
+    "pmid": "43171415",
+    "cited_by": 0,
+    "open_access": false,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "other_therapeutic"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "antiviral"
+   ],
+   "id": "43cdab03ced9fd25",
+   "first_seen": "2026-12-13",
+   "reviewed": false,
+   "intervention_labels": [
+    "Other therapeutic"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
   {
    "title": "The missing pillar of pandemic preparedness: institutional architecture and cross-threat versatility in global health governance",
    "summary": "<h4>Background</h4>Pandemic preparedness investments often prioritize vaccines, diagnostics, laboratories, and surveillance platforms. Yet these assets do not act on their own. Their value depends on an institutional operating system: legal authority, financing, coordination, accountable agencies, district operations, and service-delivery arrangements that can mobilize when hazards change. Existing tools, including the Joint External Evaluation (JEE), assess many of these components, but do not routinely assemble cross-event evidence showing whether responsible institutions reused and adapt…",
@@ -84,7 +120,7 @@
    "extra": {
     "pmid": "43167770",
     "cited_by": 0,
-    "open_access": false,
+    "open_access": true,
     "preprint_server": ""
    },
    "intervention": [
@@ -294,6 +330,39 @@
    ],
    "id": "44a6b0321baed1cb",
    "first_seen": "2026-12-10",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC",
+   "summary": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0VacGg3Z2ZSYjVyS0p3VENEMUpwcGdmSVNSbDdrQkVlcHpLelpSYWhfbEs1UmhKNzdYQUg3b0dWN3E4NUo2WVFrUVVKZ1NzUUxBRVRfLUhqVDVxZ0dsZExidGtaMWZMamdpQ0IwUTNWMU9OWEloWEhZMlZBRDgycndKNXhOX0thZXRxRGR0bzBxVlYtTVVTZEJZOEw5Y0p3a0QwTXFGOFNpS3NQTjc5QVFjOXBmVFplSHFLdHl5dw?oc=5",
+   "doi": "",
+   "source": "Reuters",
+   "source_type": "news",
+   "published_date": "2026-12-08",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Bundibugyo Ebola"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "na",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "a571d186d569b43e",
+   "first_seen": "2026-12-13",
    "reviewed": false,
    "intervention_labels": [
     "Vaccine"
@@ -549,6 +618,37 @@
    "is_new": false
   },
   {
+   "title": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 29, Data as of 29 November 2026",
+   "summary": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 29, Data as of 29 November 2026 ReliefWeb",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbGtIWjNOZnJ4YjdDcDBWcVN0OTdTN2dDRzgwUTZINkJqUU1UZTFBNWV0dkdQdF9McTFqOVc4TkF6Y04xVVdoZjJQZEV6RlRoMXlDZlI3UVNMLXJwenoyY2hLQ18zckl5RVVZQXM1eWZnclBZNXFQM19UYjEtUlBxWWNhRGFqLWVSR1dLQlJwSS1EVTBBbmdsSlgwOEk3blJ2UjNVZWVMcER0cng4OWROcUlESlVIUFk0UjZyNVFiSlMtdXltNWl5UHJqMERteEZPU1RoUXN1ZGtfVnJYQ0JnR3JJSzVGbGpuVEhydXo1R0tzdS1YZ0M2VDRxOGNqV2QwQXQwSzZSWDZzWUxhRXJMZTJSTHptdHFZMGdRMA?oc=5",
+   "doi": "",
+   "source": "News",
+   "source_type": "news",
+   "published_date": "2026-12-07",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "feed": "WHO DON targeted search"
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "0b1d00e3085f5568",
+   "first_seen": "2026-12-13",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
    "title": "Operational readiness toolkit for filovirus disease outbreaks, including Bundibugyo, Ebola and Marburg",
    "summary": "Filovirus diseases (FVDs) pose serious public health threats, with high mortality, significant disruption of health services and substantial socioeconomic consequences. Strengthening preparedness and readiness before an outbreak occurs is critical to ensuring timely detection and effective response, reducing transmission, protecting health and care workers, maintaining essential health services and enhancing community trust and engagement. This toolkit provides a practical, structured and operational framework for assessing capacities, identifying critical gaps, prioritizing readiness actio…",
    "url": "https://iris.who.int/handle/10665/388291",
@@ -773,6 +873,42 @@
    ],
    "id": "5a8553a9e9809a19",
    "first_seen": "2026-12-08",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
+  {
+   "title": "Cost-Effective Transient Expression of Viral Glycoproteins Using Mammalian Expi293F Cells",
+   "summary": "The efficacy of most recombinant viral vaccines relies on surface glycoproteins to induce immunity and protection from infection. However, many viral glycoproteins are notoriously difficult to manufacture both at lab and industrial scales for in vitro experiments and immunization studies. They usually comprise multiple subunits, the quaternary structure of which is often critical for the induction of relevant immune responses. Furthermore, they frequently contain complex, host-derived glycosylation patterns. Correct glycosylation, multimerization, and recapitulation of the native protein st…",
+   "url": "https://doi.org/10.21769/bioprotoc.5899",
+   "doi": "10.21769/bioprotoc.5899",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-12-05",
+   "journal": "Bio-protocol",
+   "authors": "Nijhuis H, Oeverdieck S, Snitselaar JL, Mulder F, Olijhoek W, Peters S, Capella-Pujol J, Silva CM, Bontjer I, Caniels TG, van Gils MJ, Sanders RW, Sliepen K.",
+   "affiliations": "Department of Medical Microbiology and Infection Prevention, Amsterdam University Medical Centre, Amsterdam, The Netherlands. | Amsterdam institute for Immunology and Infectious diseases, Amsterdam, The Netherlands. | Department of Medical Microbiology and Infection Prevention, Amsterdam University Medical Centre, Amsterdam, The Netherlands. | Amsterdam institute for Immunology and Infectious diseases, Amsterdam, The Netherlands. | Department of Medical Microbiology and Infection Prevention, Amsterdam University Medical Centre, Amsterdam, The Netherlands. | Amsterdam institute for Immunology and Infectious diseases, Amsterdam, The Netherlands. | Department of Medical Microbiology and Infection Prevention, Amsterdam University Medical Centre, Amsterdam, The Netherlands. | Amsterdam institute for Immunology and Infectious diseases, Amsterdam, The Netherlands.",
+   "extra": {
+    "pmid": "43169574",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "immunization"
+   ],
+   "id": "f877fe64f29358a6",
+   "first_seen": "2026-12-13",
    "reviewed": false,
    "intervention_labels": [
     "Vaccine"
@@ -1040,6 +1176,40 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
+  {
+   "title": "Generalizing Early-Warning Signals of Disease Outbreaks Across Globally Distributed Human Infectious Diseases",
+   "summary": "Abrupt transitions in ecosystems are often preceded by early-warning signals of declining resilience, yet whether such signals are a general feature of disease outbreaks and which indicators perform best remain unresolved. Resolving these questions could help detect outbreak risk earlier, provide a critical window for rapid response, and save people's lives. However, actionable lead times for outbreak anticipation have not been systematically quantified, and it remains unclear how pathogen traits and socio-ecological context shape predictive reliability. Here, we conducted a synthesis using…",
+   "url": "https://doi.org/10.1111/ele.70499",
+   "doi": "10.1111/ele.70499",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-12-01",
+   "journal": "Ecology letters",
+   "authors": "Zhao Q, Korotasz A, Barbera C, Moniz N, Perkins TA, van Nes EH, Scheffer M, Rohr JR.",
+   "affiliations": "Department of Biological Sciences, University of Notre Dame, Notre Dame, Indiana, USA. | Lucy Family Institute for Data & Society, University of Notre Dame, Notre Dame, Indiana, USA. | Department of Biological Sciences, University of Notre Dame, Notre Dame, Indiana, USA. | Department of Biological Sciences, University of Notre Dame, Notre Dame, Indiana, USA. | Lucy Family Institute for Data & Society, University of Notre Dame, Notre Dame, Indiana, USA. | Department of Biological Sciences, University of Notre Dame, Notre Dame, Indiana, USA. | Department of Environmental Sciences, Wageningen University, Wageningen, the Netherlands. | Department of Environmental Sciences, Wageningen University, Wageningen, the Netherlands.",
+   "extra": {
+    "pmid": "43162241",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "be059900e7869a72",
+   "first_seen": "2026-12-13",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
    "is_new": true
   },
   {
@@ -1522,6 +1692,39 @@
    "source_type_label": "Journal article",
    "channel": "Journals (Europe PMC / PubMed)",
    "is_new": false
+  },
+  {
+   "title": "Uganda Launches Africa's First Trial of mRNA Ebola Vaccine Targeting Bundibugyo Strain",
+   "summary": "Uganda Launches Africa's First Trial of mRNA Ebola Vaccine Targeting Bundibugyo Strain Nilepost",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMmxNX1FHTmdRLWg4TzM2Tm4yb04wN2h2ZkZyZzdGaXdsU0Vqa28wOGptb3diQnQtUElpVWNXemxXbVFCNWM5SGtwMGR1Rkd0WjFodTBDVzVhVG4yN3Y3Ri1qRmlnM1RNbTVQTkdtVGNNanRwZGEyblU0ZE1CanVuSzdsT1VuU24zOHE1RWtlRXl3cmowTmhZYkYzb0NYNExjUUl3eno4WGJ5REtiS25YOXZwRm5fcHpZQkdFa3duT0U5QQ?oc=5",
+   "doi": "",
+   "source": "Nilepost",
+   "source_type": "news",
+   "published_date": "2026-11-30",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "WHO Ebola vaccine recommendation OR prioritization"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "na",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "8786dba0a3907e19",
+   "first_seen": "2026-12-13",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
   },
   {
    "title": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks",
@@ -2034,7 +2237,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola outbreak Congo vaccine"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "vaccine"
@@ -2463,7 +2666,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola vaccine"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "vaccine"
@@ -3326,7 +3529,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "The Bundibugyo Ebola Outbreak in Africa: Six-Month Situation and Response Report.",
@@ -3364,14 +3567,14 @@
    "summary": "Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 27 (9 - 15 November 2026) ReliefWeb",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaGpEVnJOajZ0bDR2dTNzdkpsSzJFTTRBTTh1RE1vaVRoVW9PTW1QaEN6NE45LTVQZUl1OXhBcXl4ZFVNT1EzRkl6OTFtQ09pdTFKeFRDYVptTXp0aVlJYmJkMXV1SjZ2SDlwVWF1dWlNXy1abEpZS2hpWHFIRTU0bVZNTG1Vb2taX2ZWRHA4Q1FrTnkya0hIdUtEZ3JlWWszdHdCU2Y2Sk42X1M2anZKckFzcENqYlhOMWdhdmEyYWtremg4VkZlLXNsLU5vQzY0b3dHcllyck9xTVEzUnV2WkdMcHk?oc=5",
    "doi": "",
-   "source": "ReliefWeb",
+   "source": "News",
    "source_type": "news",
    "published_date": "2026-11-20",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "feed": "WHO DON targeted search"
    },
    "intervention": [
     "unspecified"
@@ -3419,7 +3622,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Bundibugyo virus disease outbreak in the Democratic Republic of the Congo and Uganda at day 100: an ESCMID Emerging Infections Subcommittee update",
@@ -3459,7 +3662,7 @@
    ],
    "source_type_label": "Journal article",
    "channel": "Journals (Europe PMC / PubMed)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Tools without trust: public health diplomacy and the 2026 Bundibugyo Ebola outbreak in East Africa",
@@ -3475,7 +3678,7 @@
    "extra": {
     "pmid": "43141894",
     "cited_by": 0,
-    "open_access": false,
+    "open_access": true,
     "preprint_server": ""
    },
    "intervention": [
@@ -3694,7 +3897,7 @@
    ],
    "source_type_label": "Journal article",
    "channel": "Journals (Europe PMC / PubMed)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Assessment of Ebola virus persistence in vitreous fluid of Ebola virus disease survivors with vitreoretinal disease in Sierra Leone: a cross-sectional study",
@@ -4952,7 +5155,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "On the 50th year responding to Ebola: mapping diagnostic, vaccine, and therapeutic gaps across ebolavirus species",
@@ -5117,10 +5320,10 @@
   },
   {
    "title": "Merck Ebola Vaccine Urged for Wider Use Against Bundibugyo Outbreak in Congo",
-   "summary": "Merck Ebola Vaccine Urged for Wider Use Against Bundibugyo Outbreak in Congo Bloomberg.com",
+   "summary": "Merck Ebola Vaccine Urged for Wider Use Against Bundibugyo Outbreak in Congo Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3NUc2VUNkhWQy1YcG05QVZkb3dWNi1IWUt3cENFRHlVb0p0bUpTbzctR2V5YjhOZndDbHhUTWtBSVptUTV2VXIxNGNWYU5iWVhfOVVEOFREWWpjbW0xbGFHVU9iY2pVMmRrSU1PeVI5Ym5ZOXVJT2pMTjA1a2ZLUUpoa2U3bm4wRmxsYVdGYmpQVXYxaF9wU0hTbzg1bkg3RlNkcEhmbnhZUFY2X01ESE9ldnlNNFNHc2l6MWdwYWV5ZVVCVDlLMEozVQ?oc=5",
    "doi": "",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "source_type": "news",
    "published_date": "2026-11-10",
    "journal": "",
@@ -6046,7 +6249,7 @@
    ],
    "source_type_label": "Journal article",
    "channel": "Journals (Europe PMC / PubMed)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "National Ebola preparedness policy architecture and health system readiness in the Democratic Republic of the Congo and Uganda: a scoping review anchored in the 2026 Bundibugyo outbreak",
@@ -6659,14 +6862,14 @@
    "summary": "Two new candidate vaccines to join Ebola trial as treatment research advances World Health Organization (WHO)",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNajgxMmhDVFhROUE5Y0F0cmI2MWFCUkRIOUVwUFJpOVFfYXg4UTU0QTNYNGhpeEtvUjZESFhaYlBUUVpzaWNVYXFNeThoNUI0WXhWLUREbFFqLWZWZUxiNUNsWXp4eEZwa3FxdHU1b1VrWi1yQnpJSWtfY1BSMF9aZEkxbU8tRWJBdWVydGdrNFpiNmN0MldHV0ZDSVJmR1Z5blBCWEx1N2VnUURCdFRfek80VVp6SDVRSkE?oc=5",
    "doi": "",
-   "source": "News",
+   "source": "World Health Organization (WHO)",
    "source_type": "news",
    "published_date": "2026-11-04",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "feed": "WHO DON targeted search"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "other_therapeutic"
@@ -7048,7 +7251,7 @@
    ],
    "source_type_label": "Journal article",
    "channel": "Journals (Europe PMC / PubMed)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Weekly External Situation Report 24, Data as of 1 November 2026 - BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Kenya | Nigeria",
@@ -7480,7 +7683,7 @@
    ],
    "source_type_label": "Journal article",
    "channel": "Journals (Europe PMC / PubMed)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Explained: the new Ebola vaccine from the doctor who helped design it",
@@ -8607,7 +8810,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "WHO Ebola vaccine recommendation OR prioritization"
+    "search_term": "ERVEBO Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -9009,7 +9212,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola outbreak Congo vaccine"
    },
    "intervention": [
     "vaccine"
@@ -10897,7 +11100,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola vaccine"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "vaccine"
@@ -11602,7 +11805,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "ERVEBO Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -12105,6 +12308,42 @@
    "source_type_label": "Clinical trial",
    "channel": "ClinicalTrials.gov",
    "is_new": false
+  },
+  {
+   "title": "Emerging viral diseases",
+   "summary": "This study aims to provide an overview of systemic and ocular manifestations of preselected emerging viral diseases. A comprehensive review of the literature was conducted in the PubMed database. We describe current insights into epidemiology, systemic manifestations, ocular features, diagnosis, treatment, and prognosis of preselected emerging arboviral and nonarboviral diseases. Arboviruses refer to a group of ribonucleic acid viruses transmitted to humans by the bite of hematophagous arthropods, mainly mosquitoes. They mostly circulate in tropical and subtropical zones and pose important…",
+   "url": "https://doi.org/10.4103/sjopt.sjopt_250_26",
+   "doi": "10.4103/sjopt.sjopt_250_26",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-10-08",
+   "journal": "Saudi journal of ophthalmology : official journal of the Saudi Ophthalmological Society",
+   "authors": "Ksiaa I, Thomas AA, Mahendradas P, Curi A, Nabi W, Khairallah M.",
+   "affiliations": "Department of Ophthalmology, Fattouma Bourguiba University Hospital, Faculty of Medicine, University of Monastir, Monastir, Tunisia. | Department of Uveitis and Ocular Immunology, Narayana Nethralaya, Bengaluru, Karnataka, India. | Department of Uveitis and Ocular Immunology, Narayana Nethralaya, Bengaluru, Karnataka, India. | Laboratory of Clinical Research in Infectious Ophthalmology, Evandro Chagas National Institute of Infectiology (INI/Fiocruz), Rio de Janeiro, Brazil. | Department of Ophthalmology, Fattouma Bourguiba University Hospital, Faculty of Medicine, University of Monastir, Monastir, Tunisia. | Department of Ophthalmology, Fattouma Bourguiba University Hospital, Faculty of Medicine, University of Monastir, Monastir, Tunisia.",
+   "extra": {
+    "pmid": "43163558",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "other_therapeutic"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "antiviral"
+   ],
+   "id": "ec532a9983a66f62",
+   "first_seen": "2026-12-13",
+   "reviewed": false,
+   "intervention_labels": [
+    "Other therapeutic"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
   },
   {
    "title": "New Ebola vaccine enters clinical trials in Africa as DR Congo battles outbreak",
@@ -13667,7 +13906,7 @@
    "is_new": false
   },
   {
-   "title": "Orientações da OMS para a gestão clínica da doença causada por filovírus:  resumo executivo",
+   "title": "Orientações da OMS para a gestão clínica da doença causada por filovírus: resumo executivo",
    "summary": "Este resumo executivo apresenta as orientações da OMS para a gestão clínica da doença causada por filovírus, abrangendo infeções causadas pelos vírus Bundibugyo, Ébola, Marburg, Sudão e Taï Forest. As orientações ampliam as anteriores orientações clínicas da OMS centradas na doença causada pelo vírus Ébola e apresentam recomendações baseadas em evidências, desenvolvidas através de revisões sistemáticas e da abordagem GRADE. O documento descreve a justificação, o âmbito e os métodos utilizados na elaboração das orientações, incluindo a consulta a um grupo multidisciplinar de especialistas, a…",
    "url": "https://iris.who.int/handle/10665/387735",
    "doi": "https://doi.org/10.2471/B09893",
@@ -15262,7 +15501,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Congo launches Ebola vaccination campaign for frontline workers",
@@ -15760,6 +15999,40 @@
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
    "is_new": false
+  },
+  {
+   "title": "Evidence-informed trial recruitment planning: an integrative review of infectious disease trials in Africa",
+   "summary": "<h4>Background</h4>Persistent recruitment and retention challenges undermine trial feasibility, particularly in infectious disease trials. While regulatory frameworks like ICH-GCP and WHO-GCP emphasize ethical trial conduct, they provide limited operational guidance. This integrative review aimed to establish a baseline of the practical guidance available for planning clinical trial recruitment in infectious disease trials in Africa.<h4>Methods</h4>We conducted an integrative review to examine trial recruitment across four framework levels: macro (contextual and systemic factors), trial spo…",
+   "url": "https://doi.org/10.1186/s13063-026-10000-5",
+   "doi": "10.1186/s13063-026-10000-5",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-09-18",
+   "journal": "Trials",
+   "authors": "Cevasco KE, Pyche C, Andritsch S, Ngo K, Fulda AG, von Fricken ME.",
+   "affiliations": "One Health Center of Excellence, Emerging Pathogens Institute, College of Public Health and Health Professions, University of Florida, 2055 Mowry Rd., Gainesville, FL, 32669, USA. | University of Florida Health Science Center Libraries, Gainesville, FL, USA. | One Health Center of Excellence, Emerging Pathogens Institute, College of Public Health and Health Professions, University of Florida, 2055 Mowry Rd., Gainesville, FL, 32669, USA. | One Health Center of Excellence, Emerging Pathogens Institute, College of Public Health and Health Professions, University of Florida, 2055 Mowry Rd., Gainesville, FL, 32669, USA. | One Health Center of Excellence, Emerging Pathogens Institute, College of Public Health and Health Professions, University of Florida, 2055 Mowry Rd., Gainesville, FL, 32669, USA. | One Health Center of Excellence, Emerging Pathogens Institute, College of Public Health and Health Professions, University of Florida, 2055 Mowry Rd., Gainesville, FL, 32669, USA. mvonf@ufl.edu.",
+   "extra": {
+    "pmid": "43150094",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "a35a992ead14819e",
+   "first_seen": "2026-12-13",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
   },
   {
    "title": "Re-emergence of Bundibugyo Ebola virus disease in Central Africa: A critical threat to regional health security and the imperative for cross-border surveillance and epidemic preparedness in East Africa",
@@ -24571,7 +24844,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Africa CDC Welcomes Emergency Consultative Group Recommendations on Ebola Bundibugyo Response - Home – Africa CDC",
@@ -30124,7 +30397,7 @@
    "affiliations": "Ministry of Health of Uganda, Kampala, Uganda. | Ministry of Public Health, Hygiene and Social Welfare of Democratic Republic of the Congo, Kinshasa, Democratic Republic of the Congo. | Ministry of Health of Uganda, Kampala, Uganda. | Ministry of Health of Uganda, Kampala, Uganda. | Ministry of Health of Uganda, Kampala, Uganda. | Ministry of Public Health, Hygiene and Social Welfare of Democratic Republic of the Congo, Kinshasa, Democratic Republic of the Congo. | Ministry of Health of Uganda, Kampala, Uganda. | Uganda Country Office, World Health Organization, Kampala, Uganda.",
    "extra": {
     "pmid": "42564749",
-    "cited_by": 0,
+    "cited_by": 1,
     "open_access": true,
     "preprint_server": ""
    },
@@ -30776,7 +31049,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "WHO Introduces Ebola Test, Launches Treatment Trial",
@@ -31999,7 +32272,7 @@
    "affiliations": "Ministry of Public Health, National Communication Program for Health Promotion (PNCPS), Kinshasa P.O. Box 3088, Democratic Republic of the Congo. | Office of Infectious Diseases and Global Health Research, University of Kinshasa, Kinshasa P.O. Box 123 Kinshasa XI, Democratic Republic of the Congo. | Infectious and Tropical Diseases Service, University Hospital of Kinshasa, University of Kinshasa, Kinshasa P.O. Box 123 Kinshasa XI, Democratic Republic of the Congo.",
    "extra": {
     "pmid": "42515634",
-    "cited_by": 0,
+    "cited_by": 1,
     "open_access": true,
     "preprint_server": ""
    },
@@ -38061,6 +38334,42 @@
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
    "is_new": false
+  },
+  {
+   "title": "Cryo-EM structures of Měnglà virus GP reveal combined Ebola- and Marburg-like epitope masking strategies for antibody evasion",
+   "summary": "Ebola virus (EBOV) and Marburg virus (MARV) are highly lethal filoviruses that cause severe hemorrhagic fever in humans. A recently identified bat-borne filovirus, Měnglà virus (MLAV), uses the same NPC1 receptor as EBOV and MARV, raising concerns about its potential cross-species transmission. Here, we report cryo-EM structures of the MLAV surface glycoprotein (GP) in its unbound form and in complex with the MARV-neutralizing antibody MR191. MLAV GP exhibits distinctive structural features in the Wing and heptad repeat 1D (HR1D) regions, retains a visible Cap structure even after protease…",
+   "url": "https://doi.org/10.1073/pnas.2529436123",
+   "doi": "10.1073/pnas.2529436123",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-06-05",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "authors": "Wang L, Zou B, Liu B, Ma Y, Xue L, Habib G, Yang X, Chen X, Chen J, Zhao J, Zhang Y, Yang Z, He J, Xiong X.",
+   "affiliations": "Guangzhou Medical University-Guangzhou Institutes of Biomedicine and Health Joint School of Life Sciences, Guangdong Provincial Key Laboratory of Protein Modification and Disease, The Guangdong-Hong Kong-Macao Joint Laboratory for Cell Fate Regulation and Diseases, Guangzhou Medical University, Guangzhou, Guangdong 511436, China. | Guangzhou National Laboratory, Guangzhou, Guangdong 510005, China. | State Key Laboratory of Respiratory Disease, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangdong-Hong Kong Joint Laboratory for Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, Guangdong 510530, China. | State Key Laboratory of Respiratory Disease, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangdong-Hong Kong Joint Laboratory for Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, Guangdong 510530, China. | State Key Laboratory of Respiratory Disease, National Clinical Research Center for Respiratory Disease, Guangzhou Institute of Respiratory Health, The First Affiliated Hospital of Guangzhou Medical University, Guangzhou, Guangdong 510120, China. | State Key Laboratory of Respiratory Disease, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangdong-Hong Kong Joint Laboratory for Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, Guangdong 510530, China. | State Key Laboratory of Respiratory Disease, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangdong-Hong Kong Joint Laboratory for Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, Guangdong 510530, China. | State Key Laboratory of Respiratory Disease, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangdong-Hong Kong Joint Laboratory for Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, Guangdong 510530, China.",
+   "extra": {
+    "pmid": "42247561",
+    "cited_by": 1,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "other_therapeutic"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "treatment"
+   ],
+   "id": "8eb2b20f3d9d7a86",
+   "first_seen": "2026-12-13",
+   "reviewed": false,
+   "intervention_labels": [
+    "Other therapeutic"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
   },
   {
    "title": "What Bundibugyo Ebola vaccines and treatments are under development",
@@ -45670,7 +45979,7 @@
    "affiliations": "Department of Clinical Sciences, Liverpool School of Tropical Medicine, Liverpool, United Kingdom. | Department of Clinical Sciences, Liverpool School of Tropical Medicine, Liverpool, United Kingdom. | Department of Clinical Sciences, Liverpool School of Tropical Medicine, Liverpool, United Kingdom. | Department of Clinical Sciences, Liverpool School of Tropical Medicine, Liverpool, United Kingdom. | Centre for Neglected Tropical Diseases, Departments of Tropical Disease Biology and Vector Biology, Liverpool School of Tropical Medicine, Liverpool, United Kingdom. | Department of Clinical Sciences, Liverpool School of Tropical Medicine, Liverpool, United Kingdom. | Department of Paediatrics, Oxford Vaccine Group, University of Oxford, Oxford, United Kingdom. | Department of Clinical Sciences, Liverpool School of Tropical Medicine, Liverpool, United Kingdom.",
    "extra": {
     "pmid": "41481750",
-    "cited_by": 0,
+    "cited_by": 1,
     "open_access": true,
     "preprint_server": ""
    },
@@ -47431,7 +47740,7 @@
    "affiliations": "Makerere University Medical School, Kampala, Uganda. | Center for Research in Emerging Infectious Diseases-East and Central Africa, Washington State University Global Health-Kenya, Nairobi, Kenya. | Uganda Virus Research Institute, Entebbe, Uganda. | Baylor College of Medicine Children Foundation-Uganda, Kampala, Uganda. | Makerere University Medical School, Kampala, Uganda. | Center for Research in Emerging Infectious Diseases-East and Central Africa, Washington State University Global Health-Kenya, Nairobi, Kenya. | West Africa Research Network of Infectious Disease, Tulane University, New Orleans, USA. | Center for Research in Emerging Infectious Diseases-East and Central Africa, Washington State University Global Health-Kenya, Nairobi, Kenya.",
    "extra": {
     "pmid": "40682158",
-    "cited_by": 6,
+    "cited_by": 9,
     "open_access": true,
     "preprint_server": ""
    },
@@ -47775,7 +48084,7 @@
    "affiliations": "Uganda National Institute of Public Health, Kampala, Uganda. | Reproductive Health Department, Ministry of Health, Kampala, Uganda. | Clarke International University, Kampala, Uganda. | Department of Integrated Epidemiology, Surveillance and Public Health Emergencies, Ministry of Health, Kampala, Uganda. | Uganda National Institute of Public Health, Kampala, Uganda. | Reproductive Health Department, Ministry of Health, Kampala, Uganda. | Uganda National Institute of Public Health, Kampala, Uganda. | Reproductive Health Department, Ministry of Health, Kampala, Uganda.",
    "extra": {
     "pmid": "40837633",
-    "cited_by": 0,
+    "cited_by": 3,
     "open_access": true,
     "preprint_server": ""
    },
