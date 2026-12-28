@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T17:27:47+00:00",
- "record_count": 1696,
- "new_last_run": 1,
+ "generated_at": "2026-12-28T21:37:11+00:00",
+ "record_count": 1698,
+ "new_last_run": 2,
  "counts": {
   "by_type": {
-   "News story": 827,
+   "News story": 829,
    "Journal article": 678,
    "Clinical trial": 98,
    "Guideline / NITAG": 62,
@@ -13,7 +13,7 @@
    "Outbreak report": 1
   },
   "by_channel": {
-   "News (CBC / STAT / Reuters / …)": 827,
+   "News (CBC / STAT / Reuters / …)": 829,
    "Journals (Europe PMC / PubMed)": 678,
    "ClinicalTrials.gov": 98,
    "WHO IRIS guidance": 40,
@@ -23,17 +23,17 @@
    "WHO Disease Outbreak News": 1
   },
   "by_intervention": {
-   "Vaccine": 832,
-   "Unspecified": 636,
+   "Vaccine": 833,
+   "Unspecified": 637,
    "Other therapeutic": 230,
    "Monoclonal antibody": 70
   },
   "by_species": {
-   "human": 970,
+   "human": 972,
    "na": 661,
    "animal": 65
   },
-  "bundibugyo": 761,
+  "bundibugyo": 763,
   "canadian": 94,
   "new": 136,
   "with_altmetric": 0
@@ -42,9 +42,9 @@
   "Europe PMC (journals + preprints)": 1014,
   "ClinicalTrials.gov": 112,
   "WHO IRIS (guidance/technical reports)": 74,
-  "WHO Disease Outbreak News (targeted search)": 56,
+  "WHO Disease Outbreak News (targeted search)": 47,
   "Direct feeds (CIDRAP/WHO/EID/Africa CDC/bioRxiv/medRxiv)": 97,
-  "Google News (CBC/STAT/Reuters/...)": 344
+  "Google News (CBC/STAT/Reuters/...)": 347
  },
  "coverage": {
   "channels": [
@@ -59,12 +59,12 @@
   ],
   "run_counts": {
    "Journals (Europe PMC / PubMed)": 449,
-   "Preprints (bioRxiv / medRxiv)": 4,
+   "Preprints (bioRxiv / medRxiv)": 2,
    "ClinicalTrials.gov": 97,
    "WHO IRIS guidance": 18,
    "WHO Disease Outbreak News": 0,
    "Other guidance (Africa CDC / gov)": 1,
-   "News (CBC / STAT / Reuters / …)": 156,
+   "News (CBC / STAT / Reuters / …)": 163,
    "Press releases": 0
   },
   "fetcher_errors": []
@@ -102,6 +102,37 @@
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
    "is_new": false
+  },
+  {
+   "title": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 31, Data as of 13 December 2026",
+   "summary": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 31, Data as of 13 December 2026 ReliefWeb",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPVDFFaGprVk82Ry14OWgwOFVlTkY5NlVYSW14ZnZPam1nX1lpSE13MmNoTndYS1VLRVFLWGlENVYyOTZ0am8zTkEtREo5SndvX013TGhRTnFJYnNtczV4MmFnN2dIRXhYSnI5emg4SW5MWWNvR2FEaXItN1JSbDhEelhsYk00UlBMT29NTk11ZzRCZmZxNWhEck1qaEJkYkVUcC1WelJzc09ldjlTd0Nuc01CT2FfX1Z4RjF0a1VaeWdqdFlCUExTSmV4LUxtYW51NUx3bEtQSGtqMDhsbnloX1VoNlRUdmo2eC1McUU1U1BVR2ZEY05iNzVsb2pnTzRFcm02MjRDZERNWWNzVDRaVm1KUG1kM01jZFRkYQ?oc=5",
+   "doi": "",
+   "source": "News",
+   "source_type": "news",
+   "published_date": "2026-12-24",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "feed": "WHO DON targeted search"
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "88b6f9a475bf5afd",
+   "first_seen": "2026-12-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
   },
   {
    "title": "ICT Yearly Rounds 2026: The IPU Debate, Vaccine Policy, Measles, Ebola, and More",
@@ -4008,7 +4039,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola outbreak Congo vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -4654,7 +4685,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Uganda launches trial of mRNA Ebola vaccine",
@@ -5208,6 +5239,39 @@
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
    "is_new": false
+  },
+  {
+   "title": "Off-label expanded access to a licensed Zaire ebolavirus vaccine during the 2026 Bundibugyo virus disease outbreak: an ethical-operational framework",
+   "summary": "Off-label expanded access to a licensed Zaire ebolavirus vaccine during the 2026 Bundibugyo virus disease outbreak: an ethical-operational framework Frontiers",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2U4bU9qNlQ5RzZWbXdHTE1VQUg0UzR0N1pHNGVncy1zUUdRVHlTcXp4SWZPallmQUZ3bmJsaVVOTFVqV0R1Vmwta1g3bndNZ0VoNEVfaVhvLWRpX2JZMGVKdFJiRjFiQ0h1RXFoNUZ4dXRoZUlvR3BaR1dqRGFNXzBqRWlpOXltdTRhRDRxZ2tpMWtuaUE?oc=5",
+   "doi": "",
+   "source": "News",
+   "source_type": "news",
+   "published_date": "2026-11-24",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "feed": "WHO DON targeted search"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "f81f483ffc7d489f",
+   "first_seen": "2026-12-28",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
   },
   {
    "title": "Gavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo",
@@ -7742,7 +7806,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -8071,7 +8135,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "WHO Ebola vaccine recommendation OR prioritization"
+    "search_term": "Ebola monoclonal antibody"
    },
    "intervention": [
     "unspecified"
@@ -16758,7 +16822,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Bundibugyo Ebola"
+    "search_term": "Ebola monoclonal antibody"
    },
    "intervention": [
     "monoclonal"
@@ -17291,7 +17355,7 @@
    ],
    "source_type_label": "Journal article",
    "channel": "Journals (Europe PMC / PubMed)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "The anthropogenic fingerprint on emerging infectious diseases",
