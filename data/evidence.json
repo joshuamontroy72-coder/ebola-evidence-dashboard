@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-12-28T21:37:11+00:00",
- "record_count": 1698,
+ "generated_at": "2026-12-29T18:59:38+00:00",
+ "record_count": 1700,
  "new_last_run": 2,
  "counts": {
   "by_type": {
-   "News story": 829,
+   "News story": 830,
    "Journal article": 678,
    "Clinical trial": 98,
    "Guideline / NITAG": 62,
-   "Preprint": 27,
+   "Preprint": 28,
    "Press release": 3,
    "Outbreak report": 1
   },
   "by_channel": {
-   "News (CBC / STAT / Reuters / …)": 829,
+   "News (CBC / STAT / Reuters / …)": 830,
    "Journals (Europe PMC / PubMed)": 678,
    "ClinicalTrials.gov": 98,
    "WHO IRIS guidance": 40,
-   "Preprints (bioRxiv / medRxiv)": 27,
+   "Preprints (bioRxiv / medRxiv)": 28,
    "Other guidance (Africa CDC / gov)": 22,
    "Press releases": 3,
    "WHO Disease Outbreak News": 1
   },
   "by_intervention": {
    "Vaccine": 833,
-   "Unspecified": 637,
-   "Other therapeutic": 230,
+   "Unspecified": 638,
+   "Other therapeutic": 231,
    "Monoclonal antibody": 70
   },
   "by_species": {
-   "human": 972,
-   "na": 661,
+   "human": 973,
+   "na": 662,
    "animal": 65
   },
-  "bundibugyo": 763,
+  "bundibugyo": 765,
   "canadian": 94,
-  "new": 136,
+  "new": 138,
   "with_altmetric": 0
  },
  "source_status": {
-  "Europe PMC (journals + preprints)": 1014,
+  "Europe PMC (journals + preprints)": 395,
   "ClinicalTrials.gov": 112,
   "WHO IRIS (guidance/technical reports)": 74,
-  "WHO Disease Outbreak News (targeted search)": 47,
+  "WHO Disease Outbreak News (targeted search)": 50,
   "Direct feeds (CIDRAP/WHO/EID/Africa CDC/bioRxiv/medRxiv)": 97,
   "Google News (CBC/STAT/Reuters/...)": 347
  },
@@ -58,18 +58,82 @@
    "Press releases"
   ],
   "run_counts": {
-   "Journals (Europe PMC / PubMed)": 449,
-   "Preprints (bioRxiv / medRxiv)": 2,
+   "Journals (Europe PMC / PubMed)": 130,
+   "Preprints (bioRxiv / medRxiv)": 3,
    "ClinicalTrials.gov": 97,
    "WHO IRIS guidance": 18,
    "WHO Disease Outbreak News": 0,
    "Other guidance (Africa CDC / gov)": 1,
-   "News (CBC / STAT / Reuters / …)": 163,
+   "News (CBC / STAT / Reuters / …)": 158,
    "Press releases": 0
   },
   "fetcher_errors": []
  },
  "records": [
+  {
+   "title": "Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS (PARTNERS): protocol for a multi-country, multi-outbreak, adaptive platform randomised controlled trial",
+   "summary": "Introduction Filovirus diseases, including Ebola and Marburg virus diseases, cause severe and often fatal disease. Licensed treatments exist only for Ebola virus disease, while reliable evidence for treatment of other filoviruses, including Bundibugyo virus disease, is lacking. The unpredictable timing, size and location of outbreaks complicate the conduct of clinical trials. PARTNERS (Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS) is designed to generate reliable evidence on treatments across outbreaks, viruses, and countries. Methods and analysis PARTNERS…",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371599v1?rss=1",
+   "doi": "",
+   "source": "medRxiv",
+   "source_type": "preprint",
+   "published_date": "2026-12-29",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "feed": "medRxiv"
+   },
+   "intervention": [
+    "other_therapeutic"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "treatment"
+   ],
+   "id": "c049732954171c3b",
+   "first_seen": "2026-12-29",
+   "reviewed": false,
+   "intervention_labels": [
+    "Other therapeutic"
+   ],
+   "source_type_label": "Preprint",
+   "channel": "Preprints (bioRxiv / medRxiv)",
+   "is_new": true
+  },
+  {
+   "title": "Bundibugyo Ebola Surge: Clinical Protocols for Doctors",
+   "summary": "Bundibugyo Ebola Surge: Clinical Protocols for Doctors OC Academy",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYUNLZkRNblhMOHBPWTBzQWlnRkFRNkwwdUFSa1hkOVFGa1VtbXVkVG53azhVS3RJTE5LclFVMG1YWWJvTUhaT3hrRWp6ZzIyRkVGRExoSU5peHVBcU1vMkt2bmV0eXF4U09LWTZod3hrOHAybFpyQ0h5SldHRFN0SHctaVkxckk?oc=5",
+   "doi": "",
+   "source": "OC Academy",
+   "source_type": "news",
+   "published_date": "2026-12-29",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola monoclonal antibody"
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "na",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "cbb387e607e41c70",
+   "first_seen": "2026-12-29",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": true
+  },
   {
    "title": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak - ABC News",
    "summary": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak ABC News - Breaking News, Latest News and Videos",
@@ -535,7 +599,7 @@
   },
   {
    "title": "Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study",
-   "summary": "Background The 2026 Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of Congo (DRC), a Public Health Emergency of International Concern, has spread across borders. Neighbouring countries must decide where to focus surveillance and preparedness, but conventional importation models assign near certain risk to every connected destination. We aimed to estimate subnational risk of BVD importation from the DRC into its contiguous countries. Methods In this modelling study, we estimated the prevalence of potentially infected individuals across DRC health zones (cases reported 15…",
+   "summary": "BackgroundThe 2026 Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of Congo (DRC), a Public Health Emergency of International Concern, has spread across borders. Neighbouring countries must decide where to focus surveillance and preparedness, but conventional importation models assign near certain risk to every connected destination. We aimed to estimate subnational risk of BVD importation from the DRC into its contiguous countries. MethodsIn this modelling study, we estimated the prevalence of potentially infected individuals across DRC health zones (cases reported 15 Ma…",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371096v1?rss=1",
    "doi": "",
    "source": "medRxiv",
@@ -1884,7 +1948,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -2521,10 +2585,10 @@
   },
   {
    "title": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records",
-   "summary": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records DW.com",
+   "summary": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records dw.com",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5",
    "doi": "",
-   "source": "DW.com",
+   "source": "dw.com",
    "source_type": "news",
    "published_date": "2026-12-04",
    "journal": "",
@@ -7486,10 +7550,10 @@
   },
   {
    "title": "Merck Ebola Vaccine Urged for Wider Use Against Bundibugyo Outbreak in Congo",
-   "summary": "Merck Ebola Vaccine Urged for Wider Use Against Bundibugyo Outbreak in Congo Bloomberg.com",
+   "summary": "Merck Ebola Vaccine Urged for Wider Use Against Bundibugyo Outbreak in Congo Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3NUc2VUNkhWQy1YcG05QVZkb3dWNi1IWUt3cENFRHlVb0p0bUpTbzctR2V5YjhOZndDbHhUTWtBSVptUTV2VXIxNGNWYU5iWVhfOVVEOFREWWpjbW0xbGFHVU9iY2pVMmRrSU1PeVI5Ym5ZOXVJT2pMTjA1a2ZLUUpoa2U3bm4wRmxsYVdGYmpQVXYxaF9wU0hTbzg1bkg3RlNkcEhmbnhZUFY2X01ESE9ldnlNNFNHc2l6MWdwYWV5ZVVCVDlLMEozVQ?oc=5",
    "doi": "",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "source_type": "news",
    "published_date": "2026-11-10",
    "journal": "",
@@ -7806,7 +7870,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola vaccine"
+    "search_term": "ERVEBO Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -15310,11 +15374,11 @@
    "is_new": false
   },
   {
-   "title": "Kenya Confirms First Imported Case of Bundibugyo Ebola Virus Disease",
-   "summary": "Kenya Confirms First Imported Case of Bundibugyo Ebola Virus Disease health.go.ke",
+   "title": "Kenya Confirms First Imported Case of Bundibugyo Ebola Virus Disease | Ministry of Health",
+   "summary": "Kenya Confirms First Imported Case of Bundibugyo Ebola Virus Disease | Ministry of Health Ministry of Health",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUJxV2pGVmlacjgtVEVhWGo4Z1d5T2x5N201WEZuellnYXVJYW8tUWItS3dGZTFvRzhJcFB5VWZ1WHRCV0xPdTN3VnZVN2pWNE1fUDU5R1prXzVxTDItbENjLUk0MnVwUjZFcm5XdmVuM1NONUdTRzJxclRnQkY0SnR6Z3RwWngtTlhVdFlHbXhMZUxv?oc=5",
    "doi": "",
-   "source": "health.go.ke",
+   "source": "Ministry of Health",
    "source_type": "news",
    "published_date": "2026-10-07",
    "journal": "",
@@ -16822,7 +16886,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola monoclonal antibody"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "monoclonal"
@@ -16961,7 +17025,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola vaccine"
+    "search_term": "Bundibugyo Ebola"
    },
    "intervention": [
     "vaccine"
@@ -18047,7 +18111,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "ERVEBO Ebola vaccine"
+    "search_term": "Ebola vaccine Canada"
    },
    "intervention": [
     "vaccine"
@@ -18367,11 +18431,11 @@
    "is_new": false
   },
   {
-   "title": "DR Congo: MSF launches critical vaccination study among Ebola frontline workers",
-   "summary": "DR Congo: MSF launches critical vaccination study among Ebola frontline workers Doctors Without Borders",
+   "title": "DR Congo: MSF launches critical vaccination study among Ebola frontline workers - Doctors Without Borders",
+   "summary": "DR Congo: MSF launches critical vaccination study among Ebola frontline workers Doctors Without Borders - USA",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWNHQjdULWZDbTFzSkdFdGpTZ0dodDlsTjlPTG5vNHExM2FMeXZNQWJCVjRWd1FzZE12d21sQUxkTzA2a0VqMmI5NGw2UjVGb0ZWUlZoVFFaNnVzMl9FY3RUS0xvZEwteDJveGRnbFZIeHl1cGlHYm0wOGthaDY0MXdDYkJaNWYtUWdEeFg4Nk9SUTZVNURVYUJ2c0dMcDlIUmxXb20xWHhSanYtMGdURUNiQzV3RTBfdkZnT0hJTDg?oc=5",
    "doi": "",
-   "source": "Doctors Without Borders",
+   "source": "USA",
    "source_type": "news",
    "published_date": "2026-09-19",
    "journal": "",
