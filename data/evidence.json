@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T18:55:07+00:00",
- "record_count": 1720,
- "new_last_run": 9,
+ "generated_at": "2027-01-01T18:56:54+00:00",
+ "record_count": 1727,
+ "new_last_run": 7,
  "counts": {
   "by_type": {
    "News story": 844,
-   "Journal article": 683,
+   "Journal article": 690,
    "Clinical trial": 98,
    "Guideline / NITAG": 63,
    "Preprint": 28,
@@ -14,7 +14,7 @@
   },
   "by_channel": {
    "News (CBC / STAT / Reuters / …)": 844,
-   "Journals (Europe PMC / PubMed)": 683,
+   "Journals (Europe PMC / PubMed)": 690,
    "ClinicalTrials.gov": 98,
    "WHO IRIS guidance": 41,
    "Preprints (bioRxiv / medRxiv)": 28,
@@ -23,23 +23,23 @@
    "WHO Disease Outbreak News": 1
   },
   "by_intervention": {
-   "Vaccine": 844,
-   "Unspecified": 642,
+   "Vaccine": 847,
+   "Unspecified": 646,
    "Other therapeutic": 235,
    "Monoclonal antibody": 71
   },
   "by_species": {
-   "human": 984,
-   "na": 671,
+   "human": 990,
+   "na": 672,
    "animal": 65
   },
-  "bundibugyo": 778,
+  "bundibugyo": 783,
   "canadian": 94,
-  "new": 135,
+  "new": 132,
   "with_altmetric": 0
  },
  "source_status": {
-  "Europe PMC (journals + preprints)": 1011,
+  "Europe PMC (journals + preprints)": 1012,
   "ClinicalTrials.gov": 112,
   "WHO IRIS (guidance/technical reports)": 74,
   "WHO Disease Outbreak News (targeted search)": 56,
@@ -58,18 +58,192 @@
    "Press releases"
   ],
   "run_counts": {
-   "Journals (Europe PMC / PubMed)": 445,
+   "Journals (Europe PMC / PubMed)": 449,
    "Preprints (bioRxiv / medRxiv)": 2,
    "ClinicalTrials.gov": 97,
    "WHO IRIS guidance": 19,
    "WHO Disease Outbreak News": 0,
    "Other guidance (Africa CDC / gov)": 1,
-   "News (CBC / STAT / Reuters / …)": 168,
+   "News (CBC / STAT / Reuters / …)": 164,
    "Press releases": 0
   },
   "fetcher_errors": []
  },
  "records": [
+  {
+   "title": "High Community Seroreactivity to Ebola and Crimean-Congo Hemorrhagic Fever Viruses, Uganda",
+   "summary": "We conducted a cross-sectional serosurvey of 1,353 healthcare workers and community members at 4 high-risk sites in northern and western Uganda during 2019-2021. Seroreactivity to Ebola virus and Crimean-Congo hemorrhagic fever virus was higher among community members than healthcare workers, warranting further awareness and mitigation of community exposure.",
+   "url": "https://doi.org/10.3201/eid3301.261037",
+   "doi": "10.3201/eid3301.261037",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2027-01-01",
+   "journal": "Emerging infectious diseases",
+   "authors": "Kugler M, Burkert S, Ocen DL, Ashraf S, Atim SA, Shepherd JG, Blunsum AE, Davis C, Brady C, Tipton T, Kiggundu G, Mubiru A, Nassuna AC, Balinandi S, Kizito D, Omona V, Ocaka R, Kabugho L, Masereka E, Muhindo J, Musoki M, Munyagwa M, Atolere E, Muhindo RR, Obitre HE, Apangu P, Aliotratra R, Aniku W, Dradiku CA, Amandu CH, Achanit F, Newton M, Denis A, Atiku LA, Downing R, Bwogi J, Johnson PCD, Carroll M, Houlihan CF, Thomson EC.",
+   "affiliations": "",
+   "extra": {
+    "pmid": "43217730",
+    "cited_by": 0,
+    "open_access": false,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "na",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "8158d5f41276f23f",
+   "first_seen": "2027-01-01",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
+  {
+   "title": "Rapid and Portable Quantitative Reverse Transcription PCR for Bundibugyo ebolavirus Detection",
+   "summary": "The 2026 Bundibugyo ebolavirus (BDBV) outbreak in Africa underscores the need for rapidly deployable molecular diagnostics. We developed and analytically validated quantitative reverse transcription PCRs (qRT-PCRs) that detected BDBV, Zaire ebolavirus, Sudan ebolavirus, and a human internal control. We developed singleplex, duplex, and 4-target multiplex assays and a probe-free SYBR Green assay. We adapted the assays to a portable quantitative PCR instrument, reduced runtime from 65 to 35 minutes, and validated lyophilized reagents to reduce cold-chain requirements. All TaqMan assay formats…",
+   "url": "https://doi.org/10.3201/eid3301.261526",
+   "doi": "10.3201/eid3301.261526",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2027-01-01",
+   "journal": "Emerging infectious diseases",
+   "authors": "McMahon K, Nielsen S, Ope-Ewe O, Adedokun O, Knoll H, Talwar R, Thompson D, Amuri-Aziza A, Lumembe-Numbi R, Kabamba-Lungenyi G, Kenye KM, Matondo-Mbundu P, Ponga-Museme A, Ola-Mpumbe R, Kabanga AC, Paku-Tshambu P, Lokilo-Lofiko E, Wawina-Bokalanga T, Kinganda-Lusamaki E, Nosamiefan D, Wilkason C, Happi A, Mbala-Kingebeni P, Happi C, Al Ozonoff ES, Sabeti PC.",
+   "affiliations": "",
+   "extra": {
+    "pmid": "43217709",
+    "cited_by": 0,
+    "open_access": false,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "1da60c5b3c2659d4",
+   "first_seen": "2027-01-01",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
+  {
+   "title": "Breaking the transmission chain of the 2026 Bundibugyo virus disease outbreak in DR Congo: The AMADIRA model for partner alignment in resource-limited, conflict-affected settings (Report #4)",
+   "summary": "The effectiveness of outbreak response in resource-limited and conflict-affected settings depends not only on the availability of responding partners but also on how their capabilities are matched to evolving epidemiological and operational needs. In the 2026 Bundibugyo virus disease outbreak in the Democratic Republic of the Congo, where no vaccine or therapeutic is licensed for orthoebolavirus bundibugyoense, transmission control relies heavily on coordinated implementation of surveillance, case management, infection prevention and control, community engagement, laboratory capacity, and s…",
+   "url": "https://doi.org/10.1371/journal.pntd.0014949",
+   "doi": "10.1371/journal.pntd.0014949",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-12-31",
+   "journal": "PLoS neglected tropical diseases",
+   "authors": "Belizaire MRD, Ancia A, Kayembe-Mulumba B, Traore A, Jinadu A, N'gattia AK, Hassan F, Saidi Bilungu G, Katoto PD, Daniel EO, Ramadan OPC, Janabi MY.",
+   "affiliations": "Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo. | School of Medicine, University of Alcalá of Henares, Madrid, Spain. | World Health Organization, Country Office for the DRC, Kinshasa, Democratic Republic of the Congo. | Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo. | INSERM, BPH, U1219, University of Bordeaux, Bordeaux, France. | World Health Organization, Country Office for the DRC, Kinshasa, Democratic Republic of the Congo. | Emergency Preparedness and Response Hub, WHO Regional Office for Africa, Nairobi, Kenya. | Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo.",
+   "extra": {
+    "pmid": "43262428",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "756e49aeff53dd2d",
+   "first_seen": "2027-01-01",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
+  {
+   "title": "Breaking the transmission chain of the 2026 Bundibugyo virus disease outbreak in DR Congo: The FACILE-IPC framework in resource-limited, conflict-affected settings (Report #5)",
+   "summary": "Infection prevention and control (IPC) is central to interrupting Ebola disease transmission, yet standardized IPC packages may be insufficient in conflict-affected, resource-constrained settings where facilities differ substantially in infrastructure, staffing, security, patient volume, and access to supplies. The 2026 Bundibugyo virus disease outbreak in the Democratic Republic of the Congo highlights the need to distinguish standardized IPC principles from uniform implementation. We propose the FACILE-IPC framework as a dynamic, risk-stratified model that adapts IPC implementation to fac…",
+   "url": "https://doi.org/10.1371/journal.pntd.0014950",
+   "doi": "10.1371/journal.pntd.0014950",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-12-31",
+   "journal": "PLoS neglected tropical diseases",
+   "authors": "Olayinka AT, N'gattia AK, Kayembe-Mulumba B, Katoto PDMC, Conteh INM, Otshudiema J, Chamla DD, Ramadan OPC, Belizaire MRD, Janabi MY.",
+   "affiliations": "Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo. | Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo. | Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo. | INSERM, BPH, U1219, University of Bordeaux, Bordeaux, France. | Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo. | Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo. | Emergency Preparedness and Response Cluster, WHO Regional Office for Africa, Brazzaville, Republic of the Congo. | Emergency Preparedness and Response Hub, WHO Regional Office for Africa, Nairobi, Kenya.",
+   "extra": {
+    "pmid": "43262416",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "cb5ff2cbb1f758b3",
+   "first_seen": "2027-01-01",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
+  {
+   "title": "Rich in agreements, poor in delivery: what went wrong in global health",
+   "summary": "Between 2025 and 2026, member states adopted a Pandemic Agreement and a United Nations declaration on pandemic preparedness while donors cut development assistance for health to its lowest level since 2009. Human Immunodeficiency Virus (HIV) prevention services and the frontline health workforce contracted sharply. A Bundibugyo virus outbreak in the Democratic Republic of the Congo circulated for ~16 days before detection; global cholera deaths rose, while reported cases fell; and measles caused >1000 deaths in Bangladesh. This article argues that the defining failure of the period was the…",
+   "url": "https://doi.org/10.1093/pubmed/fdag097",
+   "doi": "10.1093/pubmed/fdag097",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-12-31",
+   "journal": "Journal of public health (Oxford, England)",
+   "authors": "Maatouk I.",
+   "affiliations": "Department of Dermatology, Faculty of Medicine and Medical Sciences, University of Balamand, Kalhat, Al-Kurah P.O. box 100 Tripoli, Lebanon.",
+   "extra": {
+    "pmid": "43262197",
+    "cited_by": 0,
+    "open_access": false,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccination"
+   ],
+   "id": "702c0b8b9f91525c",
+   "first_seen": "2027-01-01",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
   {
    "title": "WHO says Ervebo vaccine protection against Bundibugyo Ebola remains unproven",
    "summary": "WHO says Ervebo vaccine protection against Bundibugyo Ebola remains unproven The Eastleigh Voice",
@@ -105,6 +279,39 @@
    "is_new": true
   },
   {
+   "title": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak - ABC News",
+   "summary": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHZVVU52ZV9BME5XeURYMmFnb0ZvWldaTFVwMWw5STBBRmx2MVVBVnpKZHk3WndvbUR5SEEtSkNMaE5naHE0c2pFaVMtdTU4NFo3N2ItR0FHUENZWE51M0RGT1R1QjNvSXBvbWRRWjhXdlBnRzJxZERFMFAyc1FmYlQ5WWxUOHdwNzhULTh4RG42TXpSMklHand2X196QdIBowFBVV95cUxPVXgzVUE1ZndSbTNFTTdHTXJvZkM0QnVHa2xMV1FJUzRsTkwtb0gyeXlyMjM2blVSXzVSaXNNb0x4RUZZWHBmM1ZxaTlFa0JZU0JLbVpJUTVMZ0lnd2NacnpDaDVJeGptTjNJZ3lTb3pzRjdscWw3UkpobHRXLTl0T1ZWaFgxb05HZHlvUDByamxmMEJfeGIzVVMyUzJ6RDkxalpN?oc=5",
+   "doi": "",
+   "source": "Breaking News, Latest News and Videos",
+   "source_type": "news",
+   "published_date": "2026-12-31",
+   "journal": "",
+   "authors": "",
+   "affiliations": "",
+   "extra": {
+    "search_term": "Ebola vaccine Canada"
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [
+    "vaccine"
+   ],
+   "id": "1b8fe515dac758d1",
+   "first_seen": "2026-09-02",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "News story",
+   "channel": "News (CBC / STAT / Reuters / …)",
+   "is_new": false
+  },
+  {
    "title": "Modular mimicry: An emerging theme in filovirus-host interactions",
    "summary": "The ongoing outbreak of Bundibugyo virus disease in the Democratic Republic of the Congo has once again placed filoviruses, including Orthoebolaviruses and orthomarburgviruses, at the forefront of global public health. Licensed vaccines and antibody therapies remain restricted to diseases caused by Ebola virus, exposing a critical deficit in countermeasures that protect across filovirus species. Overcoming this limitation requires an in-depth understanding of the molecular interfaces that govern filovirus-host interactions. Notably, filovirus structural proteins contain highly conserved sho…",
    "url": "https://doi.org/10.1371/journal.ppat.1014865",
@@ -118,7 +325,7 @@
    "extra": {
     "pmid": "43257852",
     "cited_by": 0,
-    "open_access": false,
+    "open_access": true,
     "preprint_server": ""
    },
    "intervention": [
@@ -270,39 +477,6 @@
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
    "is_new": true
-  },
-  {
-   "title": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak - ABC News",
-   "summary": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHZVVU52ZV9BME5XeURYMmFnb0ZvWldaTFVwMWw5STBBRmx2MVVBVnpKZHk3WndvbUR5SEEtSkNMaE5naHE0c2pFaVMtdTU4NFo3N2ItR0FHUENZWE51M0RGT1R1QjNvSXBvbWRRWjhXdlBnRzJxZERFMFAyc1FmYlQ5WWxUOHdwNzhULTh4RG42TXpSMklHand2X196QdIBowFBVV95cUxPVXgzVUE1ZndSbTNFTTdHTXJvZkM0QnVHa2xMV1FJUzRsTkwtb0gyeXlyMjM2blVSXzVSaXNNb0x4RUZZWHBmM1ZxaTlFa0JZU0JLbVpJUTVMZ0lnd2NacnpDaDVJeGptTjNJZ3lTb3pzRjdscWw3UkpobHRXLTl0T1ZWaFgxb05HZHlvUDByamxmMEJfeGIzVVMyUzJ6RDkxalpN?oc=5",
-   "doi": "",
-   "source": "Breaking News, Latest News and Videos",
-   "source_type": "news",
-   "published_date": "2026-12-29",
-   "journal": "",
-   "authors": "",
-   "affiliations": "",
-   "extra": {
-    "search_term": "Ebola vaccine Canada"
-   },
-   "intervention": [
-    "vaccine"
-   ],
-   "species": "human",
-   "bundibugyo": false,
-   "canadian": false,
-   "keywords_matched": [
-    "vaccine"
-   ],
-   "id": "1b8fe515dac758d1",
-   "first_seen": "2026-09-02",
-   "reviewed": false,
-   "intervention_labels": [
-    "Vaccine"
-   ],
-   "source_type_label": "News story",
-   "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": false
   },
   {
    "title": "Situation update: The 2026 Ebola outbreak caused by the Bundibugyo virus - 24 Dec 2026",
@@ -1498,6 +1672,44 @@
    "is_new": true
   },
   {
+   "title": "Off-label expanded access to a licensed Zaire ebolavirus vaccine during the 2026 Bundibugyo virus disease outbreak: an ethical-operational framework",
+   "summary": "Bundibugyo virus causes the largest Ebola disease outbreak ever recorded in the Democratic Republic of the Congo, with 7,890 confirmed cases and 3,799 deaths reported by 23 September 2026. No vaccine or therapeutic is licensed against this species. The countermeasures with the strongest evidence base were developed against Ebola virus (formerly Zaire ebolavirus), a distinct species, and the question of whether a licensed Zaire-targeted vaccine should be used against Bundibugyo virus has now been answered in policy: WHO emergency guidance of 31 August 2026 permits Ervebo to be offered to hea…",
+   "url": "https://doi.org/10.3389/fpubh.2026.2020610",
+   "doi": "10.3389/fpubh.2026.2020610",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-12-16",
+   "journal": "Frontiers in public health",
+   "authors": "Belizaire MRD, Chamla D, Daniel EO, Ramadan OPC, Koua EL, Conteh IN, Jinadu A, N'Gattia AK, Janabi MY.",
+   "affiliations": "Emergency Preparedness and Response Cluster, World Health Organization Regional Office for Africa, Brazzaville, Republic of the Congo. | School of Medicine, University of Alcalá de Henares, Madrid, Spain. | Emergency Preparedness and Response Hub, World Health Organization Regional Office for Africa, Nairobi, Kenya. | Emergency Preparedness and Response Cluster, World Health Organization Regional Office for Africa, Brazzaville, Republic of the Congo. | Emergency Preparedness and Response Cluster, World Health Organization Regional Office for Africa, Brazzaville, Republic of the Congo. | Emergency Preparedness and Response Hub, World Health Organization Regional Office for Africa, Dakar, Senegal. | Emergency Preparedness and Response Cluster, World Health Organization Regional Office for Africa, Brazzaville, Republic of the Congo. | Emergency Preparedness and Response Hub, World Health Organization Regional Office for Africa, Nairobi, Kenya.",
+   "extra": {
+    "pmid": "43259929",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "vaccine"
+   ],
+   "species": "human",
+   "bundibugyo": true,
+   "canadian": false,
+   "keywords_matched": [
+    "ervebo",
+    "vaccination",
+    "vaccine"
+   ],
+   "id": "6790e3a210ed3718",
+   "first_seen": "2027-01-01",
+   "reviewed": false,
+   "intervention_labels": [
+    "Vaccine"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
+  },
+  {
    "title": "Ebola outbreak in Uganda and the Democratic Republic of the Congo: a call for urgent action and improved outbreak response strategies",
    "summary": "<h4>Introduction</h4>The 2026 outbreak caused by Bundibugyo virus (BDBV) began in the Democratic Republic of the Congo (DRC), with cases also reported in Uganda, Kenya and Nigeria. It was declared on 15 May 2026 and became a Public Health Emergency of International Concern two days later. This review compares the DRC and Uganda, identifies features of each response, and derives priority actions for outbreak control and preparedness.<h4>Methods</h4>We conducted a structured narrative review of situation reports from WHO, ECDC, US CDC, Africa CDC and national ministries, and of peer-reviewed…",
    "url": "https://doi.org/10.1080/07853890.2026.2779511",
@@ -2277,7 +2489,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Moderna Joins Bundibugyo Ebola Vaccine Trial in DRC",
@@ -2310,7 +2522,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC",
@@ -2409,7 +2621,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
@@ -2442,7 +2654,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Nigeria declares Bundibugyo Ebola outbreak over after 42 days without a new case",
@@ -3585,7 +3797,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "The first test of a vaccine targeting the Bundibugyo virus causing Ebola begins in Congo",
@@ -4579,7 +4791,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola vaccine"
+    "search_term": "Ebola outbreak Congo vaccine"
    },
    "intervention": [
     "vaccine"
@@ -6140,6 +6352,40 @@
    "source_type_label": "Guideline / NITAG",
    "channel": "WHO IRIS guidance",
    "is_new": false
+  },
+  {
+   "title": "One Health priorities beyond 2026: translating advances in science, surveillance and governance into prevention and preparedness",
+   "summary": "The interdependence of human, animal and environmental health and persistent gaps between multisectoral commitments and effective implementation were highlighted in The Lancet 2023 One Health series. Since then, advances in genomic and environmental surveillance, artificial intelligence and international governance have created new opportunities for infectious disease prevention and preparedness. However, avian influenza A(H5N1), filovirus outbreaks, antimicrobial resistance and the 2026 Andes virus cruise-ship outbreak illustrate continuing challenges in surveillance, coordination and resp…",
+   "url": "https://doi.org/10.1016/j.ijid.2026.109274",
+   "doi": "10.1016/j.ijid.2026.109274",
+   "source": "Europe PMC",
+   "source_type": "journal_article",
+   "published_date": "2026-11-23",
+   "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+   "authors": "Traore T, Al-Abri SS, Ntoumi F, McHugh TD, Ippolito G, Hasan R, Sharma A, Aklillu E, Richter C, Tembo J, Azhar EI, Hui DS, Nachega JB, Zumla A.",
+   "affiliations": "Nairobi Emergency Hub, World Health Organization Regional Office for Africa, Nairobi, Kenya. | Department of Medicine, Royal Hospital, Muscat, Oman. Electronic address: salabri@gmail.com. | Infectious Diseases Department, Fondation Congolaise pour la Recherche Médicale, Brazzaville, Republic of the Congo; Institute of Tropical Medicine, University of Tübingen, Tübingen, Germany. | Center for Clinical Microbiology, Institute of Infection, Immunity and Transplantation, University College London, London, UK. | Department of Pathology and Laboratory Medicine, Saint Camillus International University of Health Sciences, Rome, Italy. | Department of Pathology and Laboratory Medicine, The Aga Khan University, Karachi, Pakistan; Faculty of Infectious and Tropical Diseases, London School of Hygiene and Tropical Medicine, London, UK. | BRIC-National Centre for Cell Science, Pune, Maharashtra, India. | Department of Global Public Health, Karolinska Institutet, Karolinska University Hospital, Stockholm, Sweden.",
+   "extra": {
+    "pmid": "43072476",
+    "cited_by": 0,
+    "open_access": true,
+    "preprint_server": ""
+   },
+   "intervention": [
+    "unspecified"
+   ],
+   "species": "human",
+   "bundibugyo": false,
+   "canadian": false,
+   "keywords_matched": [],
+   "id": "d7e21c1037bbb3ad",
+   "first_seen": "2027-01-01",
+   "reviewed": false,
+   "intervention_labels": [
+    "Unspecified"
+   ],
+   "source_type_label": "Journal article",
+   "channel": "Journals (Europe PMC / PubMed)",
+   "is_new": true
   },
   {
    "title": "WHO keeps Bundibugyo Ebola a global health emergency as DR Congo cases pass 11,600",
@@ -7809,7 +8055,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "WHO Ebola vaccine recommendation OR prioritization"
+    "search_term": "ERVEBO Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -9386,7 +9632,7 @@
    ],
    "source_type_label": "Guideline / NITAG",
    "channel": "WHO IRIS guidance",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Moderna (MRNA) Advances mRNA-1469 Ebola Vaccine to Phase 2/3 Trial in DRC",
@@ -9420,7 +9666,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "WHO recommends two new Ebola vaccine candidates for DRC outbreak trial",
@@ -9453,7 +9699,7 @@
    ],
    "source_type_label": "News story",
    "channel": "News (CBC / STAT / Reuters / …)",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Moderna Advances Investigational Bundibugyo Ebolavirus Vaccine Toward Phase 2/3 Study",
@@ -11172,7 +11418,7 @@
    ],
    "source_type_label": "Guideline / NITAG",
    "channel": "WHO IRIS guidance",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Bundibugyo Ebola Diagnostics and Global Outbreak Preparedness",
@@ -15331,7 +15577,7 @@
    ],
    "source_type_label": "Guideline / NITAG",
    "channel": "WHO IRIS guidance",
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Tribute: Dr. Charles Mbusa Munyumu - killed in action for neurosurgery",
@@ -17662,14 +17908,14 @@
    "summary": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvWHNGV1NaazlmQ0NueEdKSk5pWEE0dzFfeS00dENnRGhCR216Y0xyRXVGbkw5eldPaFU0dmZpRXZyWmZBY3V5dkZ6SWE1bjFMUlJ2UjRCX2dVa1NkSnpQSHFzQ2g0Xy1kQ2xQekxHT1JZbmx3QzZHUC1n?oc=5",
    "doi": "",
-   "source": "News",
+   "source": "World Health Organization (WHO)",
    "source_type": "news",
    "published_date": "2026-09-25",
    "journal": "",
    "authors": "",
    "affiliations": "",
    "extra": {
-    "feed": "WHO DON targeted search"
+    "search_term": "Ebola outbreak Congo vaccine"
    },
    "intervention": [
     "unspecified"
@@ -18508,7 +18754,7 @@
    "authors": "",
    "affiliations": "",
    "extra": {
-    "search_term": "Ebola outbreak Congo vaccine"
+    "search_term": "Ebola vaccine"
    },
    "intervention": [
     "vaccine"
@@ -40257,7 +40503,7 @@
    "affiliations": "Institut National de Recherche Biomédicale, Kinshasa 1197, Democratic Republic of the Congo; Department of Medical Biology, Kinshasa University Hospital, Faculty of Medicine, University of Kinshasa, Kinshasa, Democratic Republic of the Congo; Institute of Tropical Medicine, Antwerp, Belgium. | Institut National de Recherche Biomédicale, Kinshasa 1197, Democratic Republic of the Congo. | Institute of Tropical Medicine, Antwerp, Belgium. | Department of Medical Biology, Kinshasa University Hospital, Faculty of Medicine, University of Kinshasa, Kinshasa, Democratic Republic of the Congo; Rodolphe Mérieux INRB Goma Laboratory, Goma, Democratic Republic of the Congo. | Institut National de Santé Publique, Kinshasa, Democratic Republic of the Congo. | Department of Medical Microbiology and Infectious Diseases, Max Rady College of Medicine, University of Manitoba, Winnipeg, MB, Canada. | Institut National de Santé Publique, Kinshasa, Democratic Republic of the Congo. | Institut National de Recherche Biomédicale, Kinshasa 1197, Democratic Republic of the Congo; Department of Medical Biology, Kinshasa University Hospital, Faculty of Medicine, University of Kinshasa, Kinshasa, Democratic Republic of the Congo.",
    "extra": {
     "pmid": "42309094",
-    "cited_by": 3,
+    "cited_by": 6,
     "open_access": false,
     "preprint_server": ""
    },
@@ -43914,7 +44160,7 @@
    "affiliations": "Ministry of Health, Hygiene and Social Security, Kinshasa, Democratic Republic of the Congo. | Ministry of Health, Hygiene and Social Security, Kinshasa, Democratic Republic of the Congo. | WHO Country Office, Kinshasa 01206, Democratic Republic of the Congo. Electronic address: mboussouf@who.int. | Ministry of Health, Hygiene and Social Security, Kinshasa, Democratic Republic of the Congo. | Ministry of Health, Hygiene and Social Security, Kinshasa, Democratic Republic of the Congo. | Ministry of Health, Hygiene and Social Security, Kinshasa, Democratic Republic of the Congo. | WHO Country Office, Kinshasa 01206, Democratic Republic of the Congo. | WHO Country Office, Kinshasa 01206, Democratic Republic of the Congo.",
    "extra": {
     "pmid": "42214396",
-    "cited_by": 16,
+    "cited_by": 27,
     "open_access": false,
     "preprint_server": ""
    },
